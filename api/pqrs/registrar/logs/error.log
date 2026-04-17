@@ -1,0 +1,732 @@
+[2025-12-22 07:55:17] 📥 INICIANDO REGISTRO DE PQRS | CONTEXTO: {"timestamp":"2025-12-22 07:55:17"}
+[2025-12-22 07:55:17] 📋 Datos recibidos | CONTEXTO: {"campos_recibidos":["tipoSolicitud","subcategoria","nombres","apellidos","tipoDocumento","numeroDocumento","correo","telefono","departamento","ciudad","direccion","descripcion","archivos"],"tipo_solicitud":"1"}
+[2025-12-22 07:55:17] 🔄 Iniciando procesamiento de PQRS
+[2025-12-22 07:55:17] 👤 Datos del cliente recibidos | CONTEXTO: {"documento":12345678901,"tipo_documento":1,"nombres":"Ayelmer Jusephe Corzo","apellidos":"Corzo","correo":"alancorzo1512@gmail.com"}
+[2025-12-22 07:55:17] 👤 Cliente no existe, creando nuevo registro | CONTEXTO: {"documento":12345678901}
+[2025-12-22 07:55:17] ✅ Cliente creado exitosamente | CONTEXTO: {"documento":12345678901}
+[2025-12-22 07:55:17] 📁 Procesando archivos adjuntos | CONTEXTO: {"cantidad":3}
+[2025-12-22 07:55:17] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"1","nombre":"Ayelmer_Jusephe_Corzo_Corzo_12345678901_22-12-2025.png","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Corzo_12345678901_22-12-2025.png"}
+[2025-12-22 07:55:17] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"2","nombre":"Ayelmer_Jusephe_Corzo_Corzo_12345678901_22-12-2025.png","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Corzo_12345678901_22-12-2025.png"}
+[2025-12-22 07:55:17] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"3","nombre":"Ayelmer_Jusephe_Corzo_Corzo_12345678901_22-12-2025.png","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Corzo_12345678901_22-12-2025.png"}
+[2025-12-22 07:55:17] 📝 Datos de la PQRS | CONTEXTO: {"tipo_solicitud":1,"subtipo":3,"descripcion_longitud":"90 caracteres"}
+[2025-12-22 07:55:17] ✅ Tipo de PQRS validado | CONTEXTO: {"id":1,"nombre":"Petición"}
+[2025-12-22 07:55:17] ✅ Subtipo de PQRS validado | CONTEXTO: {"id":3,"descripcion":"Petición Consulta"}
+[2025-12-22 07:55:17] 💾 Insertando PQRS en la base de datos...
+[2025-12-22 07:55:17] ✅ PQRS registrada exitosamente | CONTEXTO: {"id_pqrs":"1","cliente":12345678901,"tipo":1,"subtipo":3}
+[2025-12-22 07:55:17] 📎 Archivos relacionados con PQRS | CONTEXTO: {"pqrs_id":"1","cantidad_archivos":3}
+[2025-12-22 07:55:17] ⚠️ ADVERTENCIA: Cliente no encontrado después de registro/actualización | CONTEXTO: {"documento":12345678901}
+[2025-12-22 07:55:17] 📅 Fecha de registro obtenida | CONTEXTO: {"fecha":"2025-12-22 07:55:17"}
+[2025-12-22 07:55:17] 🔄 Iniciando generación de PDF...
+[2025-12-22 07:55:17] 🔄 Iniciando generación de PDF para PQRS | CONTEXTO: {"pqrs_id":"1","cliente":"Ayelmer Jusephe Corzo"}
+[2025-12-22 07:55:17] 📁 Creando directorio para cartas PQRS | CONTEXTO: {"directorio":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/"}
+[2025-12-22 07:55:17] 📄 Leyendo plantilla HTML | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/assets\/docs\/PLANTILLA_CARTA_RECEPCION_PQR.html"}
+[2025-12-22 07:55:17] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"22 de diciembre de 2025","fecha_registro":"22 de diciembre de 2025"}
+[2025-12-22 07:55:17] 🔄 Generando PDF con DOMPDF | CONTEXTO: {"pqrs_id":"1"}
+[2025-12-22 07:55:21] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_12345678901_1.pdf","tamaño":"101557 bytes","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_12345678901_1.pdf"}
+[2025-12-22 07:55:21] 🌐 URL del PDF generada | CONTEXTO: {"url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_12345678901_1.pdf"}
+[2025-12-22 07:55:21] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_12345678901_1.pdf","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_12345678901_1.pdf","url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_12345678901_1.pdf"}
+[2025-12-22 07:55:21] 📧 Preparando envío de correo... | CONTEXTO: {"destinatario":"alancorzo1512@gmail.com"}
+[2025-12-22 07:55:21] 📧 Iniciando envío de correo para PQRS | CONTEXTO: {"pqrs_id":"1","destinatario":"alancorzo1512@gmail.com","nombre":"Ayelmer Jusephe Corzo Corzo"}
+[2025-12-22 07:55:21] 📎 Adjuntando PDF al correo | CONTEXTO: {"ruta_pdf":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_12345678901_1.pdf","tamaño":"101557 bytes"}
+[2025-12-22 07:55:21] 🚀 Enviando correo...
+[2025-12-22 07:55:25] ✅ Correo enviado exitosamente | CONTEXTO: {"pqrs_id":"1","destinatario":"alancorzo1512@gmail.com"}
+[2025-12-22 07:55:25] 🎉 PROCESO COMPLETADO EXITOSAMENTE | CONTEXTO: {"pqrs_id":"1","pdf_generado":true,"correo_enviado":true,"archivos_subidos":3,"tiempo_total":"8.1138601303101 segundos"}
+[2025-12-22 08:38:54] 📥 INICIANDO REGISTRO DE PQRS | CONTEXTO: {"timestamp":"2025-12-22 08:38:54"}
+[2025-12-22 08:38:54] 📋 Datos recibidos | CONTEXTO: {"campos_recibidos":["tipoSolicitud","subcategoria","nombres","apellidos","tipoDocumento","numeroDocumento","correo","telefono","departamento","ciudad","direccion","descripcion","archivos"],"tipo_solicitud":"3"}
+[2025-12-22 08:38:54] 🔄 Iniciando procesamiento de PQRS
+[2025-12-22 08:38:54] 👤 Datos del cliente recibidos | CONTEXTO: {"documento":1094045203,"tipo_documento":1,"nombres":"Ayelmer Jusephe Corzo","apellidos":"Corzo","correo":"alancorzo1512@gmail.com"}
+[2025-12-22 08:38:54] 👤 Cliente no existe, creando nuevo registro | CONTEXTO: {"documento":1094045203}
+[2025-12-22 08:38:54] ✅ Cliente creado exitosamente | CONTEXTO: {"documento":1094045203}
+[2025-12-22 08:38:54] 📁 Procesando archivos adjuntos | CONTEXTO: {"cantidad":3}
+[2025-12-22 08:38:54] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"4","nombre":"Ayelmer_Jusephe_Corzo_Corzo_1094045203_22-12-2025.pdf","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Corzo_1094045203_22-12-2025.pdf"}
+[2025-12-22 08:38:54] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"5","nombre":"Ayelmer_Jusephe_Corzo_Corzo_1094045203_22-12-2025.pdf","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Corzo_1094045203_22-12-2025.pdf"}
+[2025-12-22 08:38:54] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"6","nombre":"Ayelmer_Jusephe_Corzo_Corzo_1094045203_22-12-2025.png","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Corzo_1094045203_22-12-2025.png"}
+[2025-12-22 08:38:54] 📝 Datos de la PQRS | CONTEXTO: {"tipo_solicitud":3,"subtipo":10,"descripcion_longitud":"260 caracteres"}
+[2025-12-22 08:38:54] ✅ Tipo de PQRS validado | CONTEXTO: {"id":3,"nombre":"Reclamo"}
+[2025-12-22 08:38:54] ✅ Subtipo de PQRS validado | CONTEXTO: {"id":10,"descripcion":"Reclamo por facturación incorrecta o cobros indebidos"}
+[2025-12-22 08:38:54] 💾 Insertando PQRS en la base de datos...
+[2025-12-22 08:38:54] ✅ PQRS registrada exitosamente | CONTEXTO: {"id_pqrs":"2","cliente":1094045203,"tipo":3,"subtipo":10}
+[2025-12-22 08:38:54] 📎 Archivos relacionados con PQRS | CONTEXTO: {"pqrs_id":"2","cantidad_archivos":3}
+[2025-12-22 08:38:54] 👤 Datos del cliente recuperados para PDF | CONTEXTO: {"documento":1094045203}
+[2025-12-22 08:38:54] 📅 Fecha de registro obtenida | CONTEXTO: {"fecha":"2025-12-22 08:38:54"}
+[2025-12-22 08:38:54] 🔄 Iniciando generación de PDF...
+[2025-12-22 08:38:54] 🔄 Iniciando generación de PDF para PQRS | CONTEXTO: {"pqrs_id":"2","cliente":"Ayelmer Jusephe Corzo"}
+[2025-12-22 08:38:54] 📄 Leyendo plantilla HTML | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/assets\/docs\/PLANTILLA_CARTA_RECEPCION_PQR.html"}
+[2025-12-22 08:38:54] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"22 de diciembre de 2025","fecha_registro":"22 de diciembre de 2025"}
+[2025-12-22 08:38:54] 🔄 Generando PDF con DOMPDF | CONTEXTO: {"pqrs_id":"2"}
+[2025-12-22 08:38:57] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1094045203_2.pdf","tamaño":"101556 bytes","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_2.pdf"}
+[2025-12-22 08:38:57] 🌐 URL del PDF generada | CONTEXTO: {"url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_2.pdf"}
+[2025-12-22 08:38:57] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1094045203_2.pdf","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_2.pdf","url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_2.pdf"}
+[2025-12-22 08:38:57] 📧 Preparando envío de correo... | CONTEXTO: {"destinatario":"alancorzo1512@gmail.com"}
+[2025-12-22 08:38:57] 📧 Iniciando envío de correo para PQRS | CONTEXTO: {"pqrs_id":"2","destinatario":"alancorzo1512@gmail.com","nombre":"Ayelmer Jusephe Corzo Corzo"}
+[2025-12-22 08:38:57] 📎 Adjuntando PDF al correo | CONTEXTO: {"ruta_pdf":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_2.pdf","tamaño":"101556 bytes"}
+[2025-12-22 08:38:57] 🚀 Enviando correo...
+[2025-12-22 08:39:01] ✅ Correo enviado exitosamente | CONTEXTO: {"pqrs_id":"2","destinatario":"alancorzo1512@gmail.com"}
+[2025-12-22 08:39:01] 🎉 PROCESO COMPLETADO EXITOSAMENTE | CONTEXTO: {"pqrs_id":"2","pdf_generado":true,"correo_enviado":true,"archivos_subidos":3,"tiempo_total":"7.3152990341187 segundos"}
+[2025-12-22 11:07:23] 📥 INICIANDO REGISTRO DE PQRS | CONTEXTO: {"timestamp":"2025-12-22 11:07:23"}
+[2025-12-22 11:07:23] 📋 Datos recibidos | CONTEXTO: {"campos_recibidos":["tipoSolicitud","subcategoria","nombres","apellidos","tipoDocumento","numeroDocumento","correo","telefono","departamento","ciudad","direccion","descripcion","archivos"],"tipo_solicitud":"2"}
+[2025-12-22 11:07:23] 🔄 Iniciando procesamiento de PQRS
+[2025-12-22 11:07:23] 👤 Datos del cliente recibidos | CONTEXTO: {"documento":1094045203,"tipo_documento":1,"nombres":"Ayelmer Jusephe","apellidos":"Corzo Barbosa","correo":"alancorzo1512@gmail.com"}
+[2025-12-22 11:07:23] 👤 Cliente no existe, creando nuevo registro | CONTEXTO: {"documento":1094045203}
+[2025-12-22 11:07:23] ✅ Cliente creado exitosamente | CONTEXTO: {"documento":1094045203}
+[2025-12-22 11:07:23] 📁 Procesando archivos adjuntos | CONTEXTO: {"cantidad":3}
+[2025-12-22 11:07:23] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"1","nombre":"Ayelmer_Jusephe_Corzo_Barbosa_1094045203_22-12-2025.png","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Barbosa_1094045203_22-12-2025.png"}
+[2025-12-22 11:07:23] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"2","nombre":"Ayelmer_Jusephe_Corzo_Barbosa_1094045203_22-12-2025.docx","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Barbosa_1094045203_22-12-2025.docx"}
+[2025-12-22 11:07:23] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"3","nombre":"Ayelmer_Jusephe_Corzo_Barbosa_1094045203_22-12-2025.pdf","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Barbosa_1094045203_22-12-2025.pdf"}
+[2025-12-22 11:07:23] 📝 Datos de la PQRS | CONTEXTO: {"tipo_solicitud":2,"subtipo":6,"descripcion_longitud":"244 caracteres"}
+[2025-12-22 11:07:23] ✅ Tipo de PQRS validado | CONTEXTO: {"id":2,"nombre":"Quejas"}
+[2025-12-22 11:07:23] ✅ Subtipo de PQRS validado | CONTEXTO: {"id":6,"descripcion":"Queja por incumplimiento de horarios de atención y\/o entregas"}
+[2025-12-22 11:07:23] 💾 Insertando PQRS en la base de datos...
+[2025-12-22 11:07:23] ✅ PQRS registrada exitosamente | CONTEXTO: {"id_pqrs":"1","cliente":1094045203,"tipo":2,"subtipo":6}
+[2025-12-22 11:07:23] 📎 Archivos relacionados con PQRS | CONTEXTO: {"pqrs_id":"1","cantidad_archivos":3}
+[2025-12-22 11:07:23] 👤 Datos del cliente recuperados para PDF | CONTEXTO: {"documento":1094045203}
+[2025-12-22 11:07:23] 📅 Fecha de registro obtenida | CONTEXTO: {"fecha":"2025-12-22 11:07:23"}
+[2025-12-22 11:07:23] 🔄 Iniciando generación de PDF...
+[2025-12-22 11:07:23] 🔄 Iniciando generación de PDF para PQRS | CONTEXTO: {"pqrs_id":"1","cliente":"Ayelmer Jusephe"}
+[2025-12-22 11:07:23] 📄 Leyendo plantilla HTML | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/assets\/docs\/PLANTILLA_CARTA_RECEPCION_PQR.html"}
+[2025-12-22 11:07:23] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"22 de diciembre de 2025","fecha_registro":"22 de diciembre de 2025"}
+[2025-12-22 11:07:23] 🔄 Generando PDF con DOMPDF | CONTEXTO: {"pqrs_id":"1"}
+[2025-12-22 11:07:28] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1094045203_1.pdf","tamaño":"101770 bytes","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_1.pdf"}
+[2025-12-22 11:07:28] 🌐 URL del PDF generada | CONTEXTO: {"url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_1.pdf"}
+[2025-12-22 11:07:28] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1094045203_1.pdf","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_1.pdf","url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_1.pdf"}
+[2025-12-22 11:07:28] 📧 Preparando envío de correo... | CONTEXTO: {"destinatario":"alancorzo1512@gmail.com"}
+[2025-12-22 11:07:28] 📧 Iniciando envío de correo para PQRS | CONTEXTO: {"pqrs_id":"1","destinatario":"alancorzo1512@gmail.com","nombre":"Ayelmer Jusephe Corzo Barbosa"}
+[2025-12-22 11:07:28] 📎 Adjuntando PDF al correo | CONTEXTO: {"ruta_pdf":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_1.pdf","tamaño":"101770 bytes"}
+[2025-12-22 11:07:28] 🚀 Enviando correo...
+[2025-12-22 11:07:30] ✅ Correo enviado exitosamente | CONTEXTO: {"pqrs_id":"1","destinatario":"alancorzo1512@gmail.com"}
+[2025-12-22 11:07:30] 🎉 PROCESO COMPLETADO EXITOSAMENTE | CONTEXTO: {"pqrs_id":"1","pdf_generado":true,"correo_enviado":true,"archivos_subidos":3,"tiempo_total":"7.6573700904846 segundos"}
+[2025-12-22 11:10:12] 📥 INICIANDO REGISTRO DE PQRS | CONTEXTO: {"timestamp":"2025-12-22 11:10:12"}
+[2025-12-22 11:10:12] 📋 Datos recibidos | CONTEXTO: {"campos_recibidos":["tipoSolicitud","subcategoria","nombres","apellidos","tipoDocumento","numeroDocumento","correo","telefono","departamento","ciudad","direccion","descripcion","archivos"],"tipo_solicitud":"1"}
+[2025-12-22 11:10:12] 🔄 Iniciando procesamiento de PQRS
+[2025-12-22 11:10:12] 👤 Datos del cliente recibidos | CONTEXTO: {"documento":1004844018,"tipo_documento":1,"nombres":"Elidallana","apellidos":"Cristancho Caceres","correo":"alancorzo1512@gmail.com"}
+[2025-12-22 11:10:12] 👤 Cliente no existe, creando nuevo registro | CONTEXTO: {"documento":1004844018}
+[2025-12-22 11:10:12] ✅ Cliente creado exitosamente | CONTEXTO: {"documento":1004844018}
+[2025-12-22 11:10:12] 📁 Procesando archivos adjuntos | CONTEXTO: {"cantidad":1}
+[2025-12-22 11:10:12] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"4","nombre":"Elidallana_Cristancho_Caceres_1004844018_22-12-2025.png","ruta":"uploads\/Elidallana_Cristancho_Caceres_1004844018_22-12-2025.png"}
+[2025-12-22 11:10:12] 📝 Datos de la PQRS | CONTEXTO: {"tipo_solicitud":1,"subtipo":3,"descripcion_longitud":"18 caracteres"}
+[2025-12-22 11:10:12] ✅ Tipo de PQRS validado | CONTEXTO: {"id":1,"nombre":"Petición"}
+[2025-12-22 11:10:12] ✅ Subtipo de PQRS validado | CONTEXTO: {"id":3,"descripcion":"Petición Consulta"}
+[2025-12-22 11:10:12] 💾 Insertando PQRS en la base de datos...
+[2025-12-22 11:10:12] ✅ PQRS registrada exitosamente | CONTEXTO: {"id_pqrs":"2","cliente":1004844018,"tipo":1,"subtipo":3}
+[2025-12-22 11:10:12] 📎 Archivos relacionados con PQRS | CONTEXTO: {"pqrs_id":"2","cantidad_archivos":1}
+[2025-12-22 11:10:12] 👤 Datos del cliente recuperados para PDF | CONTEXTO: {"documento":1004844018}
+[2025-12-22 11:10:12] 📅 Fecha de registro obtenida | CONTEXTO: {"fecha":"2025-12-22 11:10:12"}
+[2025-12-22 11:10:12] 🔄 Iniciando generación de PDF...
+[2025-12-22 11:10:12] 🔄 Iniciando generación de PDF para PQRS | CONTEXTO: {"pqrs_id":"2","cliente":"Elidallana"}
+[2025-12-22 11:10:12] 📄 Leyendo plantilla HTML | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/assets\/docs\/PLANTILLA_CARTA_RECEPCION_PQR.html"}
+[2025-12-22 11:10:12] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"22 de diciembre de 2025","fecha_registro":"22 de diciembre de 2025"}
+[2025-12-22 11:10:12] 🔄 Generando PDF con DOMPDF | CONTEXTO: {"pqrs_id":"2"}
+[2025-12-22 11:10:13] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1004844018_2.pdf","tamaño":"101440 bytes","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1004844018_2.pdf"}
+[2025-12-22 11:10:13] 🌐 URL del PDF generada | CONTEXTO: {"url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1004844018_2.pdf"}
+[2025-12-22 11:10:13] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1004844018_2.pdf","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1004844018_2.pdf","url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1004844018_2.pdf"}
+[2025-12-22 11:10:13] 📧 Preparando envío de correo... | CONTEXTO: {"destinatario":"alancorzo1512@gmail.com"}
+[2025-12-22 11:10:13] 📧 Iniciando envío de correo para PQRS | CONTEXTO: {"pqrs_id":"2","destinatario":"alancorzo1512@gmail.com","nombre":"Elidallana Cristancho Caceres"}
+[2025-12-22 11:10:13] 📎 Adjuntando PDF al correo | CONTEXTO: {"ruta_pdf":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1004844018_2.pdf","tamaño":"101440 bytes"}
+[2025-12-22 11:10:13] 🚀 Enviando correo...
+[2025-12-22 11:10:16] ✅ Correo enviado exitosamente | CONTEXTO: {"pqrs_id":"2","destinatario":"alancorzo1512@gmail.com"}
+[2025-12-22 11:10:16] 🎉 PROCESO COMPLETADO EXITOSAMENTE | CONTEXTO: {"pqrs_id":"2","pdf_generado":true,"correo_enviado":true,"archivos_subidos":1,"tiempo_total":"3.2750220298767 segundos"}
+[2025-12-22 11:10:52] 📥 INICIANDO ASIGNACIÓN DE RESPONSABLE PQRS | CONTEXTO: {"timestamp":"2025-12-22 11:10:52"}
+[2025-12-22 11:10:52] ✅ RESPONSABLE ASIGNADO CON SEGUIMIENTO | CONTEXTO: {"id_pqrs":"2","asignado_por":"13001","responsable_anterior":"13001","responsable_nuevo":9001}
+[2025-12-22 11:11:08] 📥 INICIANDO ASIGNACIÓN DE RESPONSABLE PQRS | CONTEXTO: {"timestamp":"2025-12-22 11:11:08"}
+[2025-12-22 11:11:08] ✅ RESPONSABLE ASIGNADO CON SEGUIMIENTO | CONTEXTO: {"id_pqrs":"1","asignado_por":"13001","responsable_anterior":"13001","responsable_nuevo":10001}
+[2025-12-22 14:17:30] 📁 Creando directorio para soporte PQRS | CONTEXTO: {"directorio":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/soporte\/"}
+[2025-12-22 14:26:43] 📥 INICIANDO REGISTRO DE PQRS | CONTEXTO: {"timestamp":"2025-12-22 14:26:43"}
+[2025-12-22 14:26:43] 📋 Datos recibidos | CONTEXTO: {"campos_recibidos":["tipoSolicitud","subcategoria","nombres","apellidos","tipoDocumento","numeroDocumento","correo","telefono","departamento","ciudad","direccion","descripcion","archivos"],"tipo_solicitud":"2"}
+[2025-12-22 14:26:43] 🔄 Iniciando procesamiento de PQRS
+[2025-12-22 14:26:43] 👤 Datos del cliente recibidos | CONTEXTO: {"documento":1094045203,"tipo_documento":1,"nombres":"Ayelmer Jusephe Corzo","apellidos":"Corzo Barbosa","correo":"alancorzo1512@gmail.com"}
+[2025-12-22 14:26:43] 👤 Cliente no existe, creando nuevo registro | CONTEXTO: {"documento":1094045203}
+[2025-12-22 14:26:43] ✅ Cliente creado exitosamente | CONTEXTO: {"documento":1094045203}
+[2025-12-22 14:26:43] 📁 Procesando archivos adjuntos | CONTEXTO: {"cantidad":3}
+[2025-12-22 14:26:43] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"1","nombre":"Ayelmer_Jusephe_Corzo_Corzo_Barbosa_1094045203_22-12-2025.png","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Corzo_Barbosa_1094045203_22-12-2025.png"}
+[2025-12-22 14:26:43] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"2","nombre":"Ayelmer_Jusephe_Corzo_Corzo_Barbosa_1094045203_22-12-2025.docx","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Corzo_Barbosa_1094045203_22-12-2025.docx"}
+[2025-12-22 14:26:43] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"3","nombre":"Ayelmer_Jusephe_Corzo_Corzo_Barbosa_1094045203_22-12-2025.pdf","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Corzo_Barbosa_1094045203_22-12-2025.pdf"}
+[2025-12-22 14:26:43] 📝 Datos de la PQRS | CONTEXTO: {"tipo_solicitud":2,"subtipo":6,"descripcion_longitud":"244 caracteres"}
+[2025-12-22 14:26:43] ✅ Tipo de PQRS validado | CONTEXTO: {"id":2,"nombre":"Quejas"}
+[2025-12-22 14:26:43] ✅ Subtipo de PQRS validado | CONTEXTO: {"id":6,"descripcion":"Queja por incumplimiento de horarios de atención y\/o entregas"}
+[2025-12-22 14:26:43] 💾 Insertando PQRS en la base de datos...
+[2025-12-22 14:26:43] ✅ PQRS registrada exitosamente | CONTEXTO: {"id_pqrs":"1","cliente":1094045203,"tipo":2,"subtipo":6}
+[2025-12-22 14:26:43] 📎 Archivos relacionados con PQRS | CONTEXTO: {"pqrs_id":"1","cantidad_archivos":3}
+[2025-12-22 14:26:43] 👤 Datos del cliente recuperados para PDF | CONTEXTO: {"documento":1094045203}
+[2025-12-22 14:26:43] 📅 Fecha de registro obtenida | CONTEXTO: {"fecha":"2025-12-22 14:26:43"}
+[2025-12-22 14:26:43] 🔄 Iniciando generación de PDF...
+[2025-12-22 14:26:43] 🔄 Iniciando generación de PDF para PQRS | CONTEXTO: {"pqrs_id":"1","cliente":"Ayelmer Jusephe Corzo"}
+[2025-12-22 14:26:43] 📁 Creando directorio para cartas PQRS | CONTEXTO: {"directorio":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/"}
+[2025-12-22 14:26:43] 📄 Leyendo plantilla HTML | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/assets\/docs\/PLANTILLA_CARTA_RECEPCION_PQR.html"}
+[2025-12-22 14:26:43] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"22 de diciembre de 2025","fecha_registro":"22 de diciembre de 2025"}
+[2025-12-22 14:26:43] 🔄 Generando PDF con DOMPDF | CONTEXTO: {"pqrs_id":"1"}
+[2025-12-22 14:26:44] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1094045203_1.pdf","tamaño":"101772 bytes","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_1.pdf"}
+[2025-12-22 14:26:44] 🌐 URL del PDF generada | CONTEXTO: {"url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_1.pdf"}
+[2025-12-22 14:26:44] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1094045203_1.pdf","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_1.pdf","url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_1.pdf"}
+[2025-12-22 14:26:44] 📧 Preparando envío de correo... | CONTEXTO: {"destinatario":"alancorzo1512@gmail.com"}
+[2025-12-22 14:26:44] 📧 Iniciando envío de correo para PQRS | CONTEXTO: {"pqrs_id":"1","destinatario":"alancorzo1512@gmail.com","nombre":"Ayelmer Jusephe Corzo Corzo Barbosa"}
+[2025-12-22 14:26:44] 📎 Adjuntando PDF al correo | CONTEXTO: {"ruta_pdf":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_1.pdf","tamaño":"101772 bytes"}
+[2025-12-22 14:26:44] 🚀 Enviando correo...
+[2025-12-22 14:26:47] ✅ Correo enviado exitosamente | CONTEXTO: {"pqrs_id":"1","destinatario":"alancorzo1512@gmail.com"}
+[2025-12-22 14:26:47] 🎉 PROCESO COMPLETADO EXITOSAMENTE | CONTEXTO: {"pqrs_id":"1","pdf_generado":true,"correo_enviado":true,"archivos_subidos":3,"tiempo_total":"4.1943712234497 segundos"}
+[2025-12-22 14:29:12] 📥 INICIANDO REGISTRO DE PQRS | CONTEXTO: {"timestamp":"2025-12-22 14:29:12"}
+[2025-12-22 14:29:12] 📋 Datos recibidos | CONTEXTO: {"campos_recibidos":["tipoSolicitud","subcategoria","nombres","apellidos","tipoDocumento","numeroDocumento","correo","telefono","departamento","ciudad","direccion","descripcion","archivos"],"tipo_solicitud":"2"}
+[2025-12-22 14:29:12] 🔄 Iniciando procesamiento de PQRS
+[2025-12-22 14:29:12] 👤 Datos del cliente recibidos | CONTEXTO: {"documento":1004844018,"tipo_documento":1,"nombres":"Elidallana","apellidos":"Cristancho Caceres","correo":"alancorzo1512@gmail.com"}
+[2025-12-22 14:29:12] 👤 Cliente no existe, creando nuevo registro | CONTEXTO: {"documento":1004844018}
+[2025-12-22 14:29:12] ✅ Cliente creado exitosamente | CONTEXTO: {"documento":1004844018}
+[2025-12-22 14:29:12] 📁 Procesando archivos adjuntos | CONTEXTO: {"cantidad":1}
+[2025-12-22 14:29:12] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"4","nombre":"Elidallana_Cristancho_Caceres_1004844018_22-12-2025.png","ruta":"uploads\/Elidallana_Cristancho_Caceres_1004844018_22-12-2025.png"}
+[2025-12-22 14:29:12] 📝 Datos de la PQRS | CONTEXTO: {"tipo_solicitud":2,"subtipo":8,"descripcion_longitud":"43 caracteres"}
+[2025-12-22 14:29:12] ✅ Tipo de PQRS validado | CONTEXTO: {"id":2,"nombre":"Quejas"}
+[2025-12-22 14:29:12] ✅ Subtipo de PQRS validado | CONTEXTO: {"id":8,"descripcion":"Queja por malas condiciones en las instalaciones o servicios"}
+[2025-12-22 14:29:12] 💾 Insertando PQRS en la base de datos...
+[2025-12-22 14:29:12] ✅ PQRS registrada exitosamente | CONTEXTO: {"id_pqrs":"2","cliente":1004844018,"tipo":2,"subtipo":8}
+[2025-12-22 14:29:12] 📎 Archivos relacionados con PQRS | CONTEXTO: {"pqrs_id":"2","cantidad_archivos":1}
+[2025-12-22 14:29:12] 👤 Datos del cliente recuperados para PDF | CONTEXTO: {"documento":1004844018}
+[2025-12-22 14:29:12] 📅 Fecha de registro obtenida | CONTEXTO: {"fecha":"2025-12-22 14:29:12"}
+[2025-12-22 14:29:12] 🔄 Iniciando generación de PDF...
+[2025-12-22 14:29:12] 🔄 Iniciando generación de PDF para PQRS | CONTEXTO: {"pqrs_id":"2","cliente":"Elidallana"}
+[2025-12-22 14:29:12] 📄 Leyendo plantilla HTML | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/assets\/docs\/PLANTILLA_CARTA_RECEPCION_PQR.html"}
+[2025-12-22 14:29:12] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"22 de diciembre de 2025","fecha_registro":"22 de diciembre de 2025"}
+[2025-12-22 14:29:12] 🔄 Generando PDF con DOMPDF | CONTEXTO: {"pqrs_id":"2"}
+[2025-12-22 14:29:13] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1004844018_2.pdf","tamaño":"101440 bytes","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1004844018_2.pdf"}
+[2025-12-22 14:29:13] 🌐 URL del PDF generada | CONTEXTO: {"url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1004844018_2.pdf"}
+[2025-12-22 14:29:13] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1004844018_2.pdf","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1004844018_2.pdf","url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1004844018_2.pdf"}
+[2025-12-22 14:29:13] 📧 Preparando envío de correo... | CONTEXTO: {"destinatario":"alancorzo1512@gmail.com"}
+[2025-12-22 14:29:13] 📧 Iniciando envío de correo para PQRS | CONTEXTO: {"pqrs_id":"2","destinatario":"alancorzo1512@gmail.com","nombre":"Elidallana Cristancho Caceres"}
+[2025-12-22 14:29:13] 📎 Adjuntando PDF al correo | CONTEXTO: {"ruta_pdf":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1004844018_2.pdf","tamaño":"101440 bytes"}
+[2025-12-22 14:29:13] 🚀 Enviando correo...
+[2025-12-22 14:29:15] ✅ Correo enviado exitosamente | CONTEXTO: {"pqrs_id":"2","destinatario":"alancorzo1512@gmail.com"}
+[2025-12-22 14:29:15] 🎉 PROCESO COMPLETADO EXITOSAMENTE | CONTEXTO: {"pqrs_id":"2","pdf_generado":true,"correo_enviado":true,"archivos_subidos":1,"tiempo_total":"3.3678090572357 segundos"}
+[2025-12-22 14:30:03] 📥 INICIANDO ASIGNACIÓN DE RESPONSABLE PQRS | CONTEXTO: {"timestamp":"2025-12-22 14:30:03"}
+[2025-12-22 14:30:03] ✅ RESPONSABLE ASIGNADO CON SEGUIMIENTO | CONTEXTO: {"id_pqrs":"2","asignado_por":"13001","responsable_anterior":"13001","responsable_nuevo":9001}
+[2025-12-22 14:30:09] 📥 INICIANDO ASIGNACIÓN DE RESPONSABLE PQRS | CONTEXTO: {"timestamp":"2025-12-22 14:30:09"}
+[2025-12-22 14:30:09] ✅ RESPONSABLE ASIGNADO CON SEGUIMIENTO | CONTEXTO: {"id_pqrs":"1","asignado_por":"13001","responsable_anterior":"13001","responsable_nuevo":8001}
+[2025-12-22 14:30:52] 📁 Creando directorio para soporte PQRS | CONTEXTO: {"directorio":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/soporte\/"}
+[2025-12-22 14:33:07] 📥 INICIANDO ASIGNACIÓN DE RESPONSABLE PQRS | CONTEXTO: {"timestamp":"2025-12-22 14:33:07"}
+[2025-12-22 14:33:07] ✅ RESPONSABLE ASIGNADO CON SEGUIMIENTO | CONTEXTO: {"id_pqrs":"1","asignado_por":"13001","responsable_anterior":"13001","responsable_nuevo":3001}
+[2025-12-22 14:34:22] ═══════════════════════════════════════════════════════
+[2025-12-22 14:34:22] 🔥 ENDPOINT EJECUTADO | CONTEXTO: {"archivo":"confirmacionGerencia.php","metodo":"POST","hora":"2025-12-22 14:34:22"}
+[2025-12-22 14:34:22] 📥 INPUT RECIBIDO | CONTEXTO: {"longitud":125,"contenido":"{\"id_pqrs\":\"2\",\"estado\":6,\"observacion\":\"Esta erroneo las imagenes, hay que eliminar la segunda imagen\",\"id_usuario\":\"12001\"}"}
+[2025-12-22 14:34:22] ✅ JSON decodificado | CONTEXTO: {"keys":["id_pqrs","estado","observacion","id_usuario"]}
+[2025-12-22 14:34:22] 📋 DATOS EXTRAÍDOS | CONTEXTO: {"id_pqrs":"2","estado":6,"obs_length":61,"idUser":"12001"}
+[2025-12-22 14:34:22] 🔐 TRANSACCIÓN INICIADA | CONTEXTO: {"pqrs_id":"2"}
+[2025-12-22 14:34:22] ⚡ PROCESANDO CORRECCIÓN (ESTADO 6)
+[2025-12-22 14:34:22] ✅ PQRS enviada a corrección | CONTEXTO: {"rows":1}
+[2025-12-22 14:34:22] ✅ Observación de corrección registrada
+[2025-12-22 14:34:22] ✅ CORRECCIÓN COMPLETADA (ESTADO 6)
+[2025-12-22 15:33:52] 📥 INICIANDO REGISTRO DE PQRS | CONTEXTO: {"timestamp":"2025-12-22 15:33:52"}
+[2025-12-22 15:33:52] 📋 Datos recibidos | CONTEXTO: {"campos_recibidos":["tipoSolicitud","subcategoria","nombres","apellidos","tipoDocumento","numeroDocumento","correo","telefono","departamento","ciudad","direccion","descripcion","archivos"],"tipo_solicitud":"1"}
+[2025-12-22 15:33:52] 🔄 Iniciando procesamiento de PQRS
+[2025-12-22 15:33:52] 👤 Datos del cliente recibidos | CONTEXTO: {"documento":1234567890,"tipo_documento":6,"nombres":"Cristiano Ronaldo","apellidos":"Do Santos Aveiro","correo":"alancorzo1512@gmail.com"}
+[2025-12-22 15:33:52] 👤 Cliente no existe, creando nuevo registro | CONTEXTO: {"documento":1234567890}
+[2025-12-22 15:33:52] ✅ Cliente creado exitosamente | CONTEXTO: {"documento":1234567890}
+[2025-12-22 15:33:52] 📁 Procesando archivos adjuntos | CONTEXTO: {"cantidad":3}
+[2025-12-22 15:33:52] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"10","nombre":"Cristiano_Ronaldo_Do_Santos_Aveiro_1234567890_22-12-2025.png","ruta":"uploads\/Cristiano_Ronaldo_Do_Santos_Aveiro_1234567890_22-12-2025.png"}
+[2025-12-22 15:33:52] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"11","nombre":"Cristiano_Ronaldo_Do_Santos_Aveiro_1234567890_22-12-2025.png","ruta":"uploads\/Cristiano_Ronaldo_Do_Santos_Aveiro_1234567890_22-12-2025.png"}
+[2025-12-22 15:33:52] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"12","nombre":"Cristiano_Ronaldo_Do_Santos_Aveiro_1234567890_22-12-2025.png","ruta":"uploads\/Cristiano_Ronaldo_Do_Santos_Aveiro_1234567890_22-12-2025.png"}
+[2025-12-22 15:33:52] 👤 Responsable asignado | CONTEXTO: {"id":13001,"nombre":"Julieth Valencia"}
+[2025-12-22 15:33:52] 📝 Datos de la PQRS | CONTEXTO: {"tipo_solicitud":1,"subtipo":1,"descripcion_longitud":"18 caracteres"}
+[2025-12-22 15:33:52] ✅ Tipo de PQRS validado | CONTEXTO: {"id":1,"nombre":"Petición"}
+[2025-12-22 15:33:52] ✅ Subtipo de PQRS validado | CONTEXTO: {"id":1,"descripcion":"Petición Información"}
+[2025-12-22 15:33:52] 💾 Insertando PQRS en la base de datos...
+[2025-12-22 15:33:52] ✅ PQRS registrada exitosamente | CONTEXTO: {"id_pqrs":"3","cliente":1234567890,"tipo":1,"subtipo":1}
+[2025-12-22 15:33:52] 📎 Archivos relacionados con PQRS | CONTEXTO: {"pqrs_id":"3","cantidad_archivos":3}
+[2025-12-22 15:33:52] 👤 Datos del cliente recuperados para PDF | CONTEXTO: {"documento":1234567890}
+[2025-12-22 15:33:52] 📅 Fecha de registro obtenida | CONTEXTO: {"fecha":"2025-12-22 15:33:52"}
+[2025-12-22 15:33:52] 🔄 Iniciando generación de PDF...
+[2025-12-22 15:33:52] 🔄 Iniciando generación de PDF para PQRS | CONTEXTO: {"pqrs_id":"3","cliente":"Cristiano Ronaldo"}
+[2025-12-22 15:33:52] 📄 Leyendo plantilla HTML | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/assets\/docs\/PLANTILLA_CARTA_RECEPCION_PQR.html"}
+[2025-12-22 15:33:52] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"22 de diciembre de 2025","fecha_registro":"22 de diciembre de 2025"}
+[2025-12-22 15:33:52] 🔄 Generando PDF con DOMPDF | CONTEXTO: {"pqrs_id":"3"}
+[2025-12-22 15:33:53] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1234567890_3.pdf","tamaño":"101506 bytes","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1234567890_3.pdf"}
+[2025-12-22 15:33:53] 🌐 URL del PDF generada | CONTEXTO: {"url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1234567890_3.pdf"}
+[2025-12-22 15:33:53] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1234567890_3.pdf","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1234567890_3.pdf","url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1234567890_3.pdf"}
+[2025-12-22 15:33:53] 📧 Preparando envío de correo... | CONTEXTO: {"destinatario":"alancorzo1512@gmail.com"}
+[2025-12-22 15:33:53] 📧 Iniciando envío de correo para PQRS | CONTEXTO: {"pqrs_id":"3","destinatario":"alancorzo1512@gmail.com","nombre":"Cristiano Ronaldo Do Santos Aveiro"}
+[2025-12-22 15:33:53] 📎 Adjuntando PDF al correo | CONTEXTO: {"ruta_pdf":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1234567890_3.pdf","tamaño":"101506 bytes"}
+[2025-12-22 15:33:53] 🚀 Enviando correo...
+[2025-12-22 15:33:56] ✅ Correo enviado exitosamente | CONTEXTO: {"pqrs_id":"3","destinatario":"alancorzo1512@gmail.com"}
+[2025-12-22 15:33:56] 🎉 PROCESO COMPLETADO EXITOSAMENTE | CONTEXTO: {"pqrs_id":"3","pdf_generado":true,"correo_enviado":true,"archivos_subidos":3,"tiempo_total":"3.549957036972 segundos"}
+[2025-12-22 15:34:29] 📥 INICIANDO ASIGNACIÓN DE RESPONSABLE PQRS | CONTEXTO: {"timestamp":"2025-12-22 15:34:29"}
+[2025-12-22 15:34:29] ✅ RESPONSABLE REASIGNADO CORRECTAMENTE | CONTEXTO: {"id_pqrs":"3","asignado_por":"13001","responsable_anterior":{"id":"13001","nombre":"Julieth Valencia"},"responsable_nuevo":{"id":9001,"nombre":"Andrey Galvis"}}
+[2025-12-22 15:55:28] ═══════════════════════════════════════════════════════
+[2025-12-22 15:55:28] 🔥 ENDPOINT EJECUTADO | CONTEXTO: {"archivo":"confirmacionGerencia.php","metodo":"POST","hora":"2025-12-22 15:55:28"}
+[2025-12-22 15:55:28] 📥 INPUT RECIBIDO | CONTEXTO: {"longitud":84,"contenido":"{\"id_pqrs\":\"2\",\"estado\":6,\"observacion\":\"prueba de correccion\",\"id_usuario\":\"12001\"}"}
+[2025-12-22 15:55:28] ✅ JSON decodificado | CONTEXTO: {"keys":["id_pqrs","estado","observacion","id_usuario"]}
+[2025-12-22 15:55:28] 📋 DATOS EXTRAÍDOS | CONTEXTO: {"id_pqrs":"2","estado":6,"obs_length":20,"idUser":"12001"}
+[2025-12-22 15:55:28] 🔐 TRANSACCIÓN INICIADA | CONTEXTO: {"pqrs_id":"2"}
+[2025-12-22 15:55:28] ⚡ PROCESANDO CORRECCIÓN (ESTADO 6)
+[2025-12-22 15:55:28] ✅ PQRS enviada a corrección | CONTEXTO: {"rows":1}
+[2025-12-22 15:55:28] ✅ Observación de corrección registrada
+[2025-12-22 15:55:28] ✅ CORRECCIÓN COMPLETADA (ESTADO 6)
+[2025-12-22 16:04:58] ═══════════════════════════════════════════════════════
+[2025-12-22 16:04:58] 🔥 ENDPOINT EJECUTADO | CONTEXTO: {"archivo":"confirmacionGerencia.php","metodo":"POST","hora":"2025-12-22 16:04:58"}
+[2025-12-22 16:04:58] 📥 INPUT RECIBIDO | CONTEXTO: {"longitud":72,"contenido":"{\"id_pqrs\":\"2\",\"estado\":6,\"observacion\":\"Corrigue\",\"id_usuario\":\"12001\"}"}
+[2025-12-22 16:04:58] ✅ JSON decodificado | CONTEXTO: {"keys":["id_pqrs","estado","observacion","id_usuario"]}
+[2025-12-22 16:04:58] 📋 DATOS EXTRAÍDOS | CONTEXTO: {"id_pqrs":"2","estado":6,"obs_length":8,"idUser":"12001"}
+[2025-12-22 16:04:58] 🔐 TRANSACCIÓN INICIADA | CONTEXTO: {"pqrs_id":"2"}
+[2025-12-22 16:04:58] ⚡ PROCESANDO CORRECCIÓN (ESTADO 6)
+[2025-12-22 16:04:58] ✅ PQRS enviada a corrección | CONTEXTO: {"rows":1}
+[2025-12-22 16:04:58] ✅ Observación de corrección registrada
+[2025-12-22 16:04:58] ✅ CORRECCIÓN COMPLETADA (ESTADO 6)
+[2025-12-22 16:09:19] ═══════════════════════════════════════════════════════
+[2025-12-22 16:09:19] 🔥 ENDPOINT EJECUTADO | CONTEXTO: {"archivo":"confirmacionGerencia.php","metodo":"POST","hora":"2025-12-22 16:09:19"}
+[2025-12-22 16:09:19] 📥 INPUT RECIBIDO | CONTEXTO: {"longitud":72,"contenido":"{\"id_pqrs\":\"2\",\"estado\":6,\"observacion\":\"Corrijan\",\"id_usuario\":\"12001\"}"}
+[2025-12-22 16:09:19] ✅ JSON decodificado | CONTEXTO: {"keys":["id_pqrs","estado","observacion","id_usuario"]}
+[2025-12-22 16:09:19] 📋 DATOS EXTRAÍDOS | CONTEXTO: {"id_pqrs":"2","estado":6,"obs_length":8,"idUser":"12001"}
+[2025-12-22 16:09:19] 🔐 TRANSACCIÓN INICIADA | CONTEXTO: {"pqrs_id":"2"}
+[2025-12-22 16:09:19] ⚡ PROCESANDO CORRECCIÓN (ESTADO 6)
+[2025-12-22 16:09:19] ✅ PQRS enviada a corrección | CONTEXTO: {"rows":1}
+[2025-12-22 16:09:19] ✅ Observación de corrección registrada
+[2025-12-22 16:09:19] ✅ CORRECCIÓN COMPLETADA (ESTADO 6)
+[2025-12-22 16:10:38] ═══════════════════════════════════════════════════════
+[2025-12-22 16:10:38] 🔥 ENDPOINT EJECUTADO | CONTEXTO: {"archivo":"confirmacionGerencia.php","metodo":"POST","hora":"2025-12-22 16:10:38"}
+[2025-12-22 16:10:38] 📥 INPUT RECIBIDO | CONTEXTO: {"longitud":88,"contenido":"{\"id_pqrs\":\"2\",\"estado\":6,\"observacion\":\"Correccion, el gif no va\",\"id_usuario\":\"12001\"}"}
+[2025-12-22 16:10:38] ✅ JSON decodificado | CONTEXTO: {"keys":["id_pqrs","estado","observacion","id_usuario"]}
+[2025-12-22 16:10:38] 📋 DATOS EXTRAÍDOS | CONTEXTO: {"id_pqrs":"2","estado":6,"obs_length":24,"idUser":"12001"}
+[2025-12-22 16:10:38] 🔐 TRANSACCIÓN INICIADA | CONTEXTO: {"pqrs_id":"2"}
+[2025-12-22 16:10:38] ⚡ PROCESANDO CORRECCIÓN (ESTADO 6)
+[2025-12-22 16:10:38] ✅ PQRS enviada a corrección | CONTEXTO: {"rows":1}
+[2025-12-22 16:10:38] ✅ Observación de corrección registrada
+[2025-12-22 16:10:38] ✅ CORRECCIÓN COMPLETADA (ESTADO 6)
+[2025-12-22 16:12:08] ═══════════════════════════════════════════════════════
+[2025-12-22 16:12:08] 🔥 ENDPOINT EJECUTADO | CONTEXTO: {"archivo":"confirmacionGerencia.php","metodo":"POST","hora":"2025-12-22 16:12:08"}
+[2025-12-22 16:12:08] 📥 INPUT RECIBIDO | CONTEXTO: {"longitud":81,"contenido":"{\"id_pqrs\":\"2\",\"estado\":1,\"observacion\":\"Respuesta cliente\",\"id_usuario\":\"12001\"}"}
+[2025-12-22 16:12:08] ✅ JSON decodificado | CONTEXTO: {"keys":["id_pqrs","estado","observacion","id_usuario"]}
+[2025-12-22 16:12:08] 📋 DATOS EXTRAÍDOS | CONTEXTO: {"id_pqrs":"2","estado":1,"obs_length":17,"idUser":"12001"}
+[2025-12-22 16:12:08] 🔐 TRANSACCIÓN INICIADA | CONTEXTO: {"pqrs_id":"2"}
+[2025-12-22 16:12:08] 🟢 PROCESANDO CONFIRMACIÓN
+[2025-12-22 16:12:08] 💾 Actualizando PQRS...
+[2025-12-22 16:12:08] ✅ PQRS actualizada | CONTEXTO: {"rows":1}
+[2025-12-22 16:12:08] 👤 Obteniendo datos del cliente...
+[2025-12-22 16:12:08] ✅ Cliente encontrado | CONTEXTO: {"doc":"1004844018","correo":"alancorzo1512@gmail.com","nombre":"Elidallana Cristancho Caceres"}
+[2025-12-22 16:12:08] 📄 Generando PDF...
+[2025-12-22 16:12:08] ✅ Plantilla leída | CONTEXTO: {"size":6640}
+[2025-12-22 16:12:08] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"22 de diciembre de 2025","fecha_registro":"22 de diciembre de 2025"}
+[2025-12-22 16:12:08] ✅ Placeholders reemplazados
+[2025-12-22 16:12:10] ✅ PDF renderizado
+[2025-12-22 16:12:10] 📁 Directorio creado
+[2025-12-22 16:12:10] ✅ PDF guardado | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_respuesta_pqrs\/Respuesta_PQR_2.pdf","size":100967,"existe":"SI"}
+[2025-12-22 16:12:10] 📧 Enviando correo...
+[2025-12-22 16:12:10] 🔄 Iniciando configuración de PHPMailer
+[2025-12-22 16:12:10] ✅ PHPMailer inicializado
+[2025-12-22 16:12:10] 📬 Destinatario: alancorzo1512@gmail.com
+[2025-12-22 16:12:10] 🔍 Buscando archivos adjuntos | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/soporte\/","patron":"adjunto_2_*"}
+[2025-12-22 16:12:10] 📎 Archivos encontrados | CONTEXTO: {"total":3,"archivos":["adjunto_2_1_9001.png","adjunto_2_1_9001.xlsx","adjunto_2_1_9001_1.png"]}
+[2025-12-22 16:12:10] 📎 PDF adjuntado
+[2025-12-22 16:12:10] 📎 Archivo adjuntado: adjunto_2_1_9001.png
+[2025-12-22 16:12:10] 📎 Archivo adjuntado: adjunto_2_1_9001.xlsx
+[2025-12-22 16:12:10] 📎 Archivo adjuntado: adjunto_2_1_9001_1.png
+[2025-12-22 16:12:10] 🚀 Enviando...
+[2025-12-22 16:12:13] ✅ CORREO ENVIADO EXITOSAMENTE
+[2025-12-22 16:12:13] 🎉 TRANSACCIÓN COMPLETADA
+[2025-12-22 16:12:13] ═══════════════════════════════════════════════════════
+[2025-12-22 16:13:37] ═══════════════════════════════════════════════════════
+[2025-12-22 16:13:37] 🔥 ENDPOINT EJECUTADO | CONTEXTO: {"archivo":"confirmacionGerencia.php","metodo":"POST","hora":"2025-12-22 16:13:37"}
+[2025-12-22 16:13:37] 📥 INPUT RECIBIDO | CONTEXTO: {"longitud":65,"contenido":"{\"id_pqrs\":\"3\",\"estado\":6,\"observacion\":\"c\",\"id_usuario\":\"12001\"}"}
+[2025-12-22 16:13:37] ✅ JSON decodificado | CONTEXTO: {"keys":["id_pqrs","estado","observacion","id_usuario"]}
+[2025-12-22 16:13:37] 📋 DATOS EXTRAÍDOS | CONTEXTO: {"id_pqrs":"3","estado":6,"obs_length":1,"idUser":"12001"}
+[2025-12-22 16:13:37] 🔐 TRANSACCIÓN INICIADA | CONTEXTO: {"pqrs_id":"3"}
+[2025-12-22 16:13:37] ⚡ PROCESANDO CORRECCIÓN (ESTADO 6)
+[2025-12-22 16:13:37] ✅ PQRS enviada a corrección | CONTEXTO: {"rows":1}
+[2025-12-22 16:13:37] ✅ Observación de corrección registrada
+[2025-12-22 16:13:37] ✅ CORRECCIÓN COMPLETADA (ESTADO 6)
+[2025-12-22 16:14:18] ═══════════════════════════════════════════════════════
+[2025-12-22 16:14:18] 🔥 ENDPOINT EJECUTADO | CONTEXTO: {"archivo":"confirmacionGerencia.php","metodo":"POST","hora":"2025-12-22 16:14:18"}
+[2025-12-22 16:14:18] 📥 INPUT RECIBIDO | CONTEXTO: {"longitud":65,"contenido":"{\"id_pqrs\":\"3\",\"estado\":6,\"observacion\":\"c\",\"id_usuario\":\"12001\"}"}
+[2025-12-22 16:14:18] ✅ JSON decodificado | CONTEXTO: {"keys":["id_pqrs","estado","observacion","id_usuario"]}
+[2025-12-22 16:14:18] 📋 DATOS EXTRAÍDOS | CONTEXTO: {"id_pqrs":"3","estado":6,"obs_length":1,"idUser":"12001"}
+[2025-12-22 16:14:18] 🔐 TRANSACCIÓN INICIADA | CONTEXTO: {"pqrs_id":"3"}
+[2025-12-22 16:14:18] ⚡ PROCESANDO CORRECCIÓN (ESTADO 6)
+[2025-12-22 16:14:18] ✅ PQRS enviada a corrección | CONTEXTO: {"rows":1}
+[2025-12-22 16:14:18] ✅ Observación de corrección registrada
+[2025-12-22 16:14:18] ✅ CORRECCIÓN COMPLETADA (ESTADO 6)
+[2025-12-23 08:06:48] ═══════════════════════════════════════════════════════
+[2025-12-23 08:06:48] 🔥 ENDPOINT EJECUTADO | CONTEXTO: {"archivo":"confirmacionGerencia.php","metodo":"POST","hora":"2025-12-23 08:06:48"}
+[2025-12-23 08:06:48] 📥 INPUT RECIBIDO | CONTEXTO: {"longitud":84,"contenido":"{\"id_pqrs\":\"1\",\"estado\":6,\"observacion\":\"Elimine el adjunto 2\",\"id_usuario\":\"12001\"}"}
+[2025-12-23 08:06:48] ✅ JSON decodificado | CONTEXTO: {"keys":["id_pqrs","estado","observacion","id_usuario"]}
+[2025-12-23 08:06:48] 📋 DATOS EXTRAÍDOS | CONTEXTO: {"id_pqrs":"1","estado":6,"obs_length":20,"idUser":"12001"}
+[2025-12-23 08:06:48] 🔐 TRANSACCIÓN INICIADA | CONTEXTO: {"pqrs_id":"1"}
+[2025-12-23 08:06:48] ⚡ PROCESANDO CORRECCIÓN (ESTADO 6)
+[2025-12-23 08:06:48] ✅ PQRS enviada a corrección | CONTEXTO: {"rows":1}
+[2025-12-23 08:06:48] ✅ Observación de corrección registrada
+[2025-12-23 08:06:48] ✅ CORRECCIÓN COMPLETADA (ESTADO 6)
+[2025-12-23 09:39:04] ═══════════════════════════════════════════════════════
+[2025-12-23 09:39:04] 🔥 ENDPOINT EJECUTADO | CONTEXTO: {"archivo":"confirmacionGerencia.php","metodo":"POST","hora":"2025-12-23 09:39:04"}
+[2025-12-23 09:39:04] 📥 INPUT RECIBIDO | CONTEXTO: {"longitud":93,"contenido":"{\"id_pqrs\":\"1\",\"estado\":1,\"observacion\":\"Prueba de correccion correcta\",\"id_usuario\":\"12001\"}"}
+[2025-12-23 09:39:04] ✅ JSON decodificado | CONTEXTO: {"keys":["id_pqrs","estado","observacion","id_usuario"]}
+[2025-12-23 09:39:04] 📋 DATOS EXTRAÍDOS | CONTEXTO: {"id_pqrs":"1","estado":1,"obs_length":29,"idUser":"12001"}
+[2025-12-23 09:39:04] 🔐 TRANSACCIÓN INICIADA | CONTEXTO: {"pqrs_id":"1"}
+[2025-12-23 09:39:04] 🟢 PROCESANDO CONFIRMACIÓN
+[2025-12-23 09:39:04] 💾 Actualizando PQRS...
+[2025-12-23 09:39:04] ✅ PQRS actualizada | CONTEXTO: {"rows":1}
+[2025-12-23 09:39:04] 👤 Obteniendo datos del cliente...
+[2025-12-23 09:39:04] ✅ Cliente encontrado | CONTEXTO: {"doc":"1094045203","correo":"alancorzo1512@gmail.com","nombre":"Ayelmer Jusephe Corzo Corzo Barbosa"}
+[2025-12-23 09:39:04] 📄 Generando PDF...
+[2025-12-23 09:39:04] ✅ Plantilla leída | CONTEXTO: {"size":6640}
+[2025-12-23 09:39:04] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"23 de diciembre de 2025","fecha_registro":"22 de diciembre de 2025"}
+[2025-12-23 09:39:04] ✅ Placeholders reemplazados
+[2025-12-23 09:39:07] ✅ PDF renderizado
+[2025-12-23 09:39:09] ✅ PDF guardado | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_respuesta_pqrs\/Respuesta_PQR_1.pdf","size":101393,"existe":"SI"}
+[2025-12-23 09:39:09] 📧 Enviando correo...
+[2025-12-23 09:39:09] 🔄 Iniciando configuración de PHPMailer
+[2025-12-23 09:39:09] ✅ PHPMailer inicializado
+[2025-12-23 09:39:09] 📬 Destinatario: alancorzo1512@gmail.com
+[2025-12-23 09:39:09] 🔍 Buscando archivos adjuntos | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/soporte\/","patron":"adjunto_1_*"}
+[2025-12-23 09:39:09] 📎 Archivos encontrados | CONTEXTO: {"total":3,"archivos":["adjunto_1_1_3001.png","adjunto_1_2_3001.png","adjunto_1_3_3001.png"]}
+[2025-12-23 09:39:09] 📎 PDF adjuntado
+[2025-12-23 09:39:09] 📎 Archivo adjuntado: adjunto_1_1_3001.png
+[2025-12-23 09:39:09] 📎 Archivo adjuntado: adjunto_1_2_3001.png
+[2025-12-23 09:39:09] 📎 Archivo adjuntado: adjunto_1_3_3001.png
+[2025-12-23 09:39:09] 🚀 Enviando...
+[2025-12-23 09:39:20] ✅ CORREO ENVIADO EXITOSAMENTE
+[2025-12-23 09:39:20] 🎉 TRANSACCIÓN COMPLETADA
+[2025-12-23 09:39:20] ═══════════════════════════════════════════════════════
+[2025-12-23 09:44:39] ═══════════════════════════════════════════════════════
+[2025-12-23 09:44:39] 🔥 ENDPOINT EJECUTADO | CONTEXTO: {"archivo":"confirmacionGerencia.php","metodo":"POST","hora":"2025-12-23 09:44:39"}
+[2025-12-23 09:44:39] 📥 INPUT RECIBIDO | CONTEXTO: {"longitud":83,"contenido":"{\"id_pqrs\":\"3\",\"estado\":1,\"observacion\":\"Prueba de respuesta\",\"id_usuario\":\"12001\"}"}
+[2025-12-23 09:44:39] ✅ JSON decodificado | CONTEXTO: {"keys":["id_pqrs","estado","observacion","id_usuario"]}
+[2025-12-23 09:44:39] 📋 DATOS EXTRAÍDOS | CONTEXTO: {"id_pqrs":"3","estado":1,"obs_length":19,"idUser":"12001"}
+[2025-12-23 09:44:39] 🔐 TRANSACCIÓN INICIADA | CONTEXTO: {"pqrs_id":"3"}
+[2025-12-23 09:44:39] 🟢 PROCESANDO CONFIRMACIÓN
+[2025-12-23 09:44:39] 💾 Actualizando PQRS...
+[2025-12-23 09:44:39] ✅ PQRS actualizada | CONTEXTO: {"rows":1}
+[2025-12-23 09:44:39] 👤 Obteniendo datos del cliente...
+[2025-12-23 09:44:39] ✅ Cliente encontrado | CONTEXTO: {"doc":"1234567890","correo":"alancorzo1512@gmail.com","nombre":"Cristiano Ronaldo Do Santos Aveiro"}
+[2025-12-23 09:44:39] 📄 Generando PDF...
+[2025-12-23 09:44:39] ✅ Plantilla leída | CONTEXTO: {"size":6640}
+[2025-12-23 09:44:39] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"23 de diciembre de 2025","fecha_registro":"22 de diciembre de 2025"}
+[2025-12-23 09:44:39] ✅ Placeholders reemplazados
+[2025-12-23 09:44:40] ✅ PDF renderizado
+[2025-12-23 09:44:40] ✅ PDF guardado | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_respuesta_pqrs\/Respuesta_PQR_3.pdf","size":100832,"existe":"SI"}
+[2025-12-23 09:44:40] 📧 Enviando correo...
+[2025-12-23 09:44:40] 🔄 Iniciando configuración de PHPMailer
+[2025-12-23 09:44:40] ✅ PHPMailer inicializado
+[2025-12-23 09:44:40] 📬 Destinatario: alancorzo1512@gmail.com
+[2025-12-23 09:44:40] 🔍 Buscando archivos adjuntos | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/soporte\/","patron":"adjunto_3_*"}
+[2025-12-23 09:44:40] 📎 Archivos encontrados | CONTEXTO: {"total":0,"archivos":[]}
+[2025-12-23 09:44:40] 📎 PDF adjuntado
+[2025-12-23 09:44:40] 🚀 Enviando...
+[2025-12-23 09:44:44] ✅ CORREO ENVIADO EXITOSAMENTE
+[2025-12-23 09:44:44] 🎉 TRANSACCIÓN COMPLETADA
+[2025-12-23 09:44:44] ═══════════════════════════════════════════════════════
+[2025-12-29 07:26:41] 📥 INICIANDO REGISTRO DE PQRS | CONTEXTO: {"timestamp":"2025-12-29 07:26:41"}
+[2025-12-29 07:26:41] 📋 Datos recibidos | CONTEXTO: {"campos_recibidos":["tipoSolicitud","subcategoria","nombres","apellidos","tipoDocumento","numeroDocumento","correo","telefono","departamento","ciudad","direccion","descripcion","archivos"],"tipo_solicitud":"1"}
+[2025-12-29 07:26:41] 🔄 Iniciando procesamiento de PQRS
+[2025-12-29 07:26:41] 👤 Datos del cliente recibidos | CONTEXTO: {"documento":1094045203,"tipo_documento":1,"nombres":"Ayelmer Jusephe","apellidos":"Corzo Barbosa","correo":"alancorzo1512@gmail.com"}
+[2025-12-29 07:26:41] 👤 Cliente no existe, creando nuevo registro | CONTEXTO: {"documento":1094045203}
+[2025-12-29 07:26:41] ✅ Cliente creado exitosamente | CONTEXTO: {"documento":1094045203}
+[2025-12-29 07:26:41] 📁 Procesando archivos adjuntos | CONTEXTO: {"cantidad":3}
+[2025-12-29 07:26:41] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"1","nombre":"Ayelmer_Jusephe_Corzo_Barbosa_1094045203_29-12-2025.png","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Barbosa_1094045203_29-12-2025.png"}
+[2025-12-29 07:26:41] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"2","nombre":"Ayelmer_Jusephe_Corzo_Barbosa_1094045203_29-12-2025.png","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Barbosa_1094045203_29-12-2025.png"}
+[2025-12-29 07:26:41] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"3","nombre":"Ayelmer_Jusephe_Corzo_Barbosa_1094045203_29-12-2025.png","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Barbosa_1094045203_29-12-2025.png"}
+[2025-12-29 07:26:41] 👤 Responsable asignado | CONTEXTO: {"id":13001,"nombre":"Julieth Valencia"}
+[2025-12-29 07:26:41] 📝 Datos de la PQRS | CONTEXTO: {"tipo_solicitud":1,"subtipo":2,"descripcion_longitud":"81 caracteres"}
+[2025-12-29 07:26:41] ✅ Tipo de PQRS validado | CONTEXTO: {"id":1,"nombre":"Petición"}
+[2025-12-29 07:26:41] ✅ Subtipo de PQRS validado | CONTEXTO: {"id":2,"descripcion":"Petición Documentos"}
+[2025-12-29 07:26:41] 💾 Insertando PQRS en la base de datos...
+[2025-12-29 07:26:41] ✅ PQRS registrada exitosamente | CONTEXTO: {"id_pqrs":"1","cliente":1094045203,"tipo":1,"subtipo":2}
+[2025-12-29 07:26:41] 📎 Archivos relacionados con PQRS | CONTEXTO: {"pqrs_id":"1","cantidad_archivos":3}
+[2025-12-29 07:26:41] 👤 Datos del cliente recuperados para PDF | CONTEXTO: {"documento":1094045203}
+[2025-12-29 07:26:41] 📅 Fecha de registro obtenida | CONTEXTO: {"fecha":"2025-12-29 07:26:41"}
+[2025-12-29 07:26:41] 🔄 Iniciando generación de PDF...
+[2025-12-29 07:26:41] 🔄 Iniciando generación de PDF para PQRS | CONTEXTO: {"pqrs_id":"1","cliente":"Ayelmer Jusephe"}
+[2025-12-29 07:26:41] 📁 Creando directorio para cartas PQRS | CONTEXTO: {"directorio":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/"}
+[2025-12-29 07:26:41] 📄 Leyendo plantilla HTML | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/assets\/docs\/PLANTILLA_CARTA_RECEPCION_PQR.html"}
+[2025-12-29 07:26:42] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"29 de diciembre de 2025","fecha_registro":"29 de diciembre de 2025"}
+[2025-12-29 07:26:42] 🔄 Generando PDF con DOMPDF | CONTEXTO: {"pqrs_id":"1"}
+[2025-12-29 07:26:48] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1094045203_1.pdf","tamaño":"101873 bytes","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_1.pdf"}
+[2025-12-29 07:26:48] 🌐 URL del PDF generada | CONTEXTO: {"url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_1.pdf"}
+[2025-12-29 07:26:48] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1094045203_1.pdf","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_1.pdf","url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_1.pdf"}
+[2025-12-29 07:26:48] 📧 Preparando envío de correo... | CONTEXTO: {"destinatario":"alancorzo1512@gmail.com"}
+[2025-12-29 07:26:48] 📧 Iniciando envío de correo para PQRS | CONTEXTO: {"pqrs_id":"1","destinatario":"alancorzo1512@gmail.com","nombre":"Ayelmer Jusephe Corzo Barbosa"}
+[2025-12-29 07:26:48] 📎 Adjuntando PDF al correo | CONTEXTO: {"ruta_pdf":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_1.pdf","tamaño":"101873 bytes"}
+[2025-12-29 07:26:48] 🚀 Enviando correo...
+[2025-12-29 07:26:51] ✅ Correo enviado exitosamente | CONTEXTO: {"pqrs_id":"1","destinatario":"alancorzo1512@gmail.com"}
+[2025-12-29 07:26:51] 🎉 PROCESO COMPLETADO EXITOSAMENTE | CONTEXTO: {"pqrs_id":"1","pdf_generado":true,"correo_enviado":true,"archivos_subidos":3,"tiempo_total":"9.6410319805145 segundos"}
+[2025-12-29 07:28:47] 📥 INICIANDO REGISTRO DE PQRS | CONTEXTO: {"timestamp":"2025-12-29 07:28:47"}
+[2025-12-29 07:28:47] 📋 Datos recibidos | CONTEXTO: {"campos_recibidos":["tipoSolicitud","subcategoria","nombres","apellidos","tipoDocumento","numeroDocumento","correo","telefono","departamento","ciudad","direccion","descripcion","archivos"],"tipo_solicitud":"1"}
+[2025-12-29 07:28:47] 🔄 Iniciando procesamiento de PQRS
+[2025-12-29 07:28:47] 👤 Datos del cliente recibidos | CONTEXTO: {"documento":12345678,"tipo_documento":1,"nombres":"Juan Pérez","apellidos":"Rodríguez López","correo":"alancorzo1512@gmail.com"}
+[2025-12-29 07:28:47] 👤 Cliente no existe, creando nuevo registro | CONTEXTO: {"documento":12345678}
+[2025-12-29 07:28:47] ✅ Cliente creado exitosamente | CONTEXTO: {"documento":12345678}
+[2025-12-29 07:28:47] 📁 Procesando archivos adjuntos | CONTEXTO: {"cantidad":3}
+[2025-12-29 07:28:47] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"4","nombre":"Juan_Pérez_Rodríguez_López_12345678_29-12-2025.png","ruta":"uploads\/Juan_Pérez_Rodríguez_López_12345678_29-12-2025.png"}
+[2025-12-29 07:28:47] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"5","nombre":"Juan_Pérez_Rodríguez_López_12345678_29-12-2025.png","ruta":"uploads\/Juan_Pérez_Rodríguez_López_12345678_29-12-2025.png"}
+[2025-12-29 07:28:47] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"6","nombre":"Juan_Pérez_Rodríguez_López_12345678_29-12-2025.png","ruta":"uploads\/Juan_Pérez_Rodríguez_López_12345678_29-12-2025.png"}
+[2025-12-29 07:28:47] 👤 Responsable asignado | CONTEXTO: {"id":13001,"nombre":"Julieth Valencia"}
+[2025-12-29 07:28:47] 📝 Datos de la PQRS | CONTEXTO: {"tipo_solicitud":1,"subtipo":1,"descripcion_longitud":"18 caracteres"}
+[2025-12-29 07:28:47] ✅ Tipo de PQRS validado | CONTEXTO: {"id":1,"nombre":"Petición"}
+[2025-12-29 07:28:47] ✅ Subtipo de PQRS validado | CONTEXTO: {"id":1,"descripcion":"Petición Información"}
+[2025-12-29 07:28:47] 💾 Insertando PQRS en la base de datos...
+[2025-12-29 07:28:47] ✅ PQRS registrada exitosamente | CONTEXTO: {"id_pqrs":"2","cliente":12345678,"tipo":1,"subtipo":1}
+[2025-12-29 07:28:47] 📎 Archivos relacionados con PQRS | CONTEXTO: {"pqrs_id":"2","cantidad_archivos":3}
+[2025-12-29 07:28:47] 👤 Datos del cliente recuperados para PDF | CONTEXTO: {"documento":12345678}
+[2025-12-29 07:28:47] 📅 Fecha de registro obtenida | CONTEXTO: {"fecha":"2025-12-29 07:28:47"}
+[2025-12-29 07:28:47] 🔄 Iniciando generación de PDF...
+[2025-12-29 07:28:47] 🔄 Iniciando generación de PDF para PQRS | CONTEXTO: {"pqrs_id":"2","cliente":"Juan Pérez"}
+[2025-12-29 07:28:47] 📄 Leyendo plantilla HTML | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/assets\/docs\/PLANTILLA_CARTA_RECEPCION_PQR.html"}
+[2025-12-29 07:28:47] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"29 de diciembre de 2025","fecha_registro":"29 de diciembre de 2025"}
+[2025-12-29 07:28:47] 🔄 Generando PDF con DOMPDF | CONTEXTO: {"pqrs_id":"2"}
+[2025-12-29 07:28:47] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_12345678_2.pdf","tamaño":"102134 bytes","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_12345678_2.pdf"}
+[2025-12-29 07:28:47] 🌐 URL del PDF generada | CONTEXTO: {"url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_12345678_2.pdf"}
+[2025-12-29 07:28:47] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_12345678_2.pdf","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_12345678_2.pdf","url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_12345678_2.pdf"}
+[2025-12-29 07:28:47] 📧 Preparando envío de correo... | CONTEXTO: {"destinatario":"alancorzo1512@gmail.com"}
+[2025-12-29 07:28:47] 📧 Iniciando envío de correo para PQRS | CONTEXTO: {"pqrs_id":"2","destinatario":"alancorzo1512@gmail.com","nombre":"Juan Pérez Rodríguez López"}
+[2025-12-29 07:28:47] 📎 Adjuntando PDF al correo | CONTEXTO: {"ruta_pdf":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_12345678_2.pdf","tamaño":"102134 bytes"}
+[2025-12-29 07:28:47] 🚀 Enviando correo...
+[2025-12-29 07:28:50] ✅ Correo enviado exitosamente | CONTEXTO: {"pqrs_id":"2","destinatario":"alancorzo1512@gmail.com"}
+[2025-12-29 07:28:50] 🎉 PROCESO COMPLETADO EXITOSAMENTE | CONTEXTO: {"pqrs_id":"2","pdf_generado":true,"correo_enviado":true,"archivos_subidos":3,"tiempo_total":"3.2852299213409 segundos"}
+[2025-12-29 07:37:16] 📥 INICIANDO REGISTRO DE PQRS | CONTEXTO: {"timestamp":"2025-12-29 07:37:16"}
+[2025-12-29 07:37:16] 📋 Datos recibidos | CONTEXTO: {"campos_recibidos":["tipoSolicitud","subcategoria","nombres","apellidos","tipoDocumento","numeroDocumento","correo","telefono","departamento","ciudad","direccion","descripcion","archivos"],"tipo_solicitud":"2"}
+[2025-12-29 07:37:16] 🔄 Iniciando procesamiento de PQRS
+[2025-12-29 07:37:16] 👤 Datos del cliente recibidos | CONTEXTO: {"documento":1094045203,"tipo_documento":1,"nombres":"Ayelmer Jusephe Corzo Barbosa","apellidos":"Corzo Barbosa","correo":"alancorzo1512@gmail.com"}
+[2025-12-29 07:37:16] 👤 Cliente no existe, creando nuevo registro | CONTEXTO: {"documento":1094045203}
+[2025-12-29 07:37:16] ✅ Cliente creado exitosamente | CONTEXTO: {"documento":1094045203}
+[2025-12-29 07:37:16] 📁 Procesando archivos adjuntos | CONTEXTO: {"cantidad":3}
+[2025-12-29 07:37:16] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"7","nombre":"Ayelmer_Jusephe_Corzo_Barbosa_Corzo_Barbosa_1094045203_29-12-2025_695275fcd9fab.png","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Barbosa_Corzo_Barbosa_1094045203_29-12-2025_695275fcd9fab.png"}
+[2025-12-29 07:37:16] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"8","nombre":"Ayelmer_Jusephe_Corzo_Barbosa_Corzo_Barbosa_1094045203_29-12-2025_695275fcdb5ed.png","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Barbosa_Corzo_Barbosa_1094045203_29-12-2025_695275fcdb5ed.png"}
+[2025-12-29 07:37:16] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"9","nombre":"Ayelmer_Jusephe_Corzo_Barbosa_Corzo_Barbosa_1094045203_29-12-2025_695275fcdbd95.png","ruta":"uploads\/Ayelmer_Jusephe_Corzo_Barbosa_Corzo_Barbosa_1094045203_29-12-2025_695275fcdbd95.png"}
+[2025-12-29 07:37:16] 👤 Responsable asignado | CONTEXTO: {"id":13001,"nombre":"Julieth Valencia"}
+[2025-12-29 07:37:16] 📝 Datos de la PQRS | CONTEXTO: {"tipo_solicitud":2,"subtipo":4,"descripcion_longitud":"175 caracteres"}
+[2025-12-29 07:37:16] ✅ Tipo de PQRS validado | CONTEXTO: {"id":2,"nombre":"Quejas"}
+[2025-12-29 07:37:16] ✅ Subtipo de PQRS validado | CONTEXTO: {"id":4,"descripcion":"Queja por atención comercial y\/o entregas"}
+[2025-12-29 07:37:16] 💾 Insertando PQRS en la base de datos...
+[2025-12-29 07:37:16] ✅ PQRS registrada exitosamente | CONTEXTO: {"id_pqrs":"3","cliente":1094045203,"tipo":2,"subtipo":4}
+[2025-12-29 07:37:16] 📎 Archivos relacionados con PQRS | CONTEXTO: {"pqrs_id":"3","cantidad_archivos":3}
+[2025-12-29 07:37:16] 👤 Datos del cliente recuperados para PDF | CONTEXTO: {"documento":1094045203}
+[2025-12-29 07:37:16] 📅 Fecha de registro obtenida | CONTEXTO: {"fecha":"2025-12-29 07:37:16"}
+[2025-12-29 07:37:16] 🔄 Iniciando generación de PDF...
+[2025-12-29 07:37:16] 🔄 Iniciando generación de PDF para PQRS | CONTEXTO: {"pqrs_id":"3","cliente":"Ayelmer Jusephe Corzo Barbosa"}
+[2025-12-29 07:37:16] 📄 Leyendo plantilla HTML | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/assets\/docs\/PLANTILLA_CARTA_RECEPCION_PQR.html"}
+[2025-12-29 07:37:16] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"29 de diciembre de 2025","fecha_registro":"29 de diciembre de 2025"}
+[2025-12-29 07:37:16] 🔄 Generando PDF con DOMPDF | CONTEXTO: {"pqrs_id":"3"}
+[2025-12-29 07:37:17] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1094045203_3.pdf","tamaño":"101983 bytes","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_3.pdf"}
+[2025-12-29 07:37:17] 🌐 URL del PDF generada | CONTEXTO: {"url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_3.pdf"}
+[2025-12-29 07:37:17] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1094045203_3.pdf","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_3.pdf","url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_3.pdf"}
+[2025-12-29 07:37:17] 📧 Preparando envío de correo... | CONTEXTO: {"destinatario":"alancorzo1512@gmail.com"}
+[2025-12-29 07:37:17] 📧 Iniciando envío de correo para PQRS | CONTEXTO: {"pqrs_id":"3","destinatario":"alancorzo1512@gmail.com","nombre":"Ayelmer Jusephe Corzo Barbosa Corzo Barbosa"}
+[2025-12-29 07:37:17] 📎 Adjuntando PDF al correo | CONTEXTO: {"ruta_pdf":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1094045203_3.pdf","tamaño":"101983 bytes"}
+[2025-12-29 07:37:17] 🚀 Enviando correo...
+[2025-12-29 07:37:20] ✅ Correo enviado exitosamente | CONTEXTO: {"pqrs_id":"3","destinatario":"alancorzo1512@gmail.com"}
+[2025-12-29 07:37:20] 🎉 PROCESO COMPLETADO EXITOSAMENTE | CONTEXTO: {"pqrs_id":"3","pdf_generado":true,"correo_enviado":true,"archivos_subidos":3,"tiempo_total":"3.5557188987732 segundos"}
+[2025-12-29 07:49:27] 📥 INICIANDO ASIGNACIÓN DE RESPONSABLE PQRS | CONTEXTO: {"timestamp":"2025-12-29 07:49:27"}
+[2025-12-29 07:49:27] ✅ RESPONSABLE REASIGNADO CORRECTAMENTE | CONTEXTO: {"id_pqrs":"3","asignado_por":"13001","responsable_anterior":{"id":"13001","nombre":"Julieth Valencia"},"responsable_nuevo":{"id":3001,"nombre":"Contable"}}
+[2025-12-29 07:52:35] 📁 Creando directorio para soporte PQRS | CONTEXTO: {"directorio":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/soporte\/"}
+[2025-12-29 08:05:07] ═══════════════════════════════════════════════════════
+[2025-12-29 08:05:07] 🔥 ENDPOINT EJECUTADO | CONTEXTO: {"archivo":"confirmacionGerencia.php","metodo":"POST","hora":"2025-12-29 08:05:07"}
+[2025-12-29 08:05:07] 📥 INPUT RECIBIDO | CONTEXTO: {"longitud":90,"contenido":"{\"id_pqrs\":\"3\",\"estado\":1,\"observacion\":\"AGRADECEMOS SU COMPRENSION\",\"id_usuario\":\"12001\"}"}
+[2025-12-29 08:05:07] ✅ JSON decodificado | CONTEXTO: {"keys":["id_pqrs","estado","observacion","id_usuario"]}
+[2025-12-29 08:05:07] 📋 DATOS EXTRAÍDOS | CONTEXTO: {"id_pqrs":"3","estado":1,"obs_length":26,"idUser":"12001"}
+[2025-12-29 08:05:07] 🔐 TRANSACCIÓN INICIADA | CONTEXTO: {"pqrs_id":"3"}
+[2025-12-29 08:05:07] 🟢 PROCESANDO CONFIRMACIÓN
+[2025-12-29 08:05:07] 💾 Actualizando PQRS...
+[2025-12-29 08:05:07] ✅ PQRS actualizada | CONTEXTO: {"rows":1}
+[2025-12-29 08:05:07] 👤 Obteniendo datos del cliente...
+[2025-12-29 08:05:07] ✅ Cliente encontrado | CONTEXTO: {"doc":"1094045203","correo":"alancorzo1512@gmail.com","nombre":"Ayelmer Jusephe Corzo Barbosa"}
+[2025-12-29 08:05:07] 📄 Generando PDF...
+[2025-12-29 08:05:07] ✅ Plantilla leída | CONTEXTO: {"size":6640}
+[2025-12-29 08:05:07] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"29 de diciembre de 2025","fecha_registro":"29 de diciembre de 2025"}
+[2025-12-29 08:05:07] ✅ Placeholders reemplazados
+[2025-12-29 08:05:08] ✅ PDF renderizado
+[2025-12-29 08:05:08] 📁 Directorio creado
+[2025-12-29 08:05:08] ✅ PDF guardado | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_respuesta_pqrs\/Respuesta_PQR_3.pdf","size":101786,"existe":"SI"}
+[2025-12-29 08:05:08] 📧 Enviando correo...
+[2025-12-29 08:05:08] 🔄 Iniciando configuración de PHPMailer
+[2025-12-29 08:05:08] ✅ PHPMailer inicializado
+[2025-12-29 08:05:08] 📬 Destinatario: alancorzo1512@gmail.com
+[2025-12-29 08:05:08] 🔍 Buscando archivos adjuntos | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/soporte\/","patron":"adjunto_3_*"}
+[2025-12-29 08:05:08] 📎 Archivos encontrados | CONTEXTO: {"total":3,"archivos":["adjunto_3_1_3001.png","adjunto_3_2_3001.png","adjunto_3_3_3001.png"]}
+[2025-12-29 08:05:08] 📎 PDF adjuntado
+[2025-12-29 08:05:08] 📎 Archivo adjuntado: adjunto_3_1_3001.png
+[2025-12-29 08:05:08] 📎 Archivo adjuntado: adjunto_3_2_3001.png
+[2025-12-29 08:05:08] 📎 Archivo adjuntado: adjunto_3_3_3001.png
+[2025-12-29 08:05:08] 🚀 Enviando...
+[2025-12-29 08:05:11] ✅ CORREO ENVIADO EXITOSAMENTE
+[2025-12-29 08:05:11] 🎉 TRANSACCIÓN COMPLETADA
+[2025-12-29 08:05:11] ═══════════════════════════════════════════════════════
+[2025-12-29 15:25:33] 📥 INICIANDO REGISTRO DE PQRS | CONTEXTO: {"timestamp":"2025-12-29 15:25:33"}
+[2025-12-29 15:25:33] 📋 Datos recibidos | CONTEXTO: {"campos_recibidos":["tipoSolicitud","subcategoria","nombres","apellidos","tipoDocumento","numeroDocumento","correo","telefono","departamento","ciudad","direccion","descripcion","archivos"],"tipo_solicitud":"1"}
+[2025-12-29 15:25:33] 🔄 Iniciando procesamiento de PQRS
+[2025-12-29 15:25:33] 👤 Datos del cliente recibidos | CONTEXTO: {"documento":1234567890,"tipo_documento":1,"nombres":"Iverson","apellidos":"Tarazona","correo":"alancorzo1512@gmail.com"}
+[2025-12-29 15:25:33] 👤 Cliente no existe, creando nuevo registro | CONTEXTO: {"documento":1234567890}
+[2025-12-29 15:25:33] ✅ Cliente creado exitosamente | CONTEXTO: {"documento":1234567890}
+[2025-12-29 15:25:33] 📁 Procesando archivos adjuntos | CONTEXTO: {"cantidad":3}
+[2025-12-29 15:25:33] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"13","nombre":"Iverson_Tarazona_1234567890_29-12-2025_6952e3bd87ac3.png","ruta":"uploads\/Iverson_Tarazona_1234567890_29-12-2025_6952e3bd87ac3.png"}
+[2025-12-29 15:25:33] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"14","nombre":"Iverson_Tarazona_1234567890_29-12-2025_6952e3bd8a9dc.png","ruta":"uploads\/Iverson_Tarazona_1234567890_29-12-2025_6952e3bd8a9dc.png"}
+[2025-12-29 15:25:33] ✅ Archivo guardado exitosamente | CONTEXTO: {"id_archivo":"15","nombre":"Iverson_Tarazona_1234567890_29-12-2025_6952e3bd8bd63.png","ruta":"uploads\/Iverson_Tarazona_1234567890_29-12-2025_6952e3bd8bd63.png"}
+[2025-12-29 15:25:33] 👤 Responsable asignado | CONTEXTO: {"id":13001,"nombre":"Julieth Valencia"}
+[2025-12-29 15:25:33] 📝 Datos de la PQRS | CONTEXTO: {"tipo_solicitud":1,"subtipo":1,"descripcion_longitud":"20 caracteres"}
+[2025-12-29 15:25:33] ✅ Tipo de PQRS validado | CONTEXTO: {"id":1,"nombre":"Petición"}
+[2025-12-29 15:25:33] ✅ Subtipo de PQRS validado | CONTEXTO: {"id":1,"descripcion":"Petición Información"}
+[2025-12-29 15:25:33] 💾 Insertando PQRS en la base de datos...
+[2025-12-29 15:25:33] ✅ PQRS registrada exitosamente | CONTEXTO: {"id_pqrs":"4","cliente":1234567890,"tipo":1,"subtipo":1}
+[2025-12-29 15:25:33] 📎 Archivos relacionados con PQRS | CONTEXTO: {"pqrs_id":"4","cantidad_archivos":3}
+[2025-12-29 15:25:33] 👤 Datos del cliente recuperados para PDF | CONTEXTO: {"documento":1234567890}
+[2025-12-29 15:25:33] 📅 Fecha de registro obtenida | CONTEXTO: {"fecha":"2025-12-29 15:25:33"}
+[2025-12-29 15:25:33] 🔄 Iniciando generación de PDF...
+[2025-12-29 15:25:33] 🔄 Iniciando generación de PDF para PQRS | CONTEXTO: {"pqrs_id":"4","cliente":"Iverson"}
+[2025-12-29 15:25:33] 📄 Leyendo plantilla HTML | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/assets\/docs\/PLANTILLA_CARTA_RECEPCION_PQR.html"}
+[2025-12-29 15:25:33] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"29 de diciembre de 2025","fecha_registro":"29 de diciembre de 2025"}
+[2025-12-29 15:25:33] 🔄 Generando PDF con DOMPDF | CONTEXTO: {"pqrs_id":"4"}
+[2025-12-29 15:25:44] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1234567890_4.pdf","tamaño":"101554 bytes","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1234567890_4.pdf"}
+[2025-12-29 15:25:44] 🌐 URL del PDF generada | CONTEXTO: {"url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1234567890_4.pdf"}
+[2025-12-29 15:25:44] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1234567890_4.pdf","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1234567890_4.pdf","url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1234567890_4.pdf"}
+[2025-12-29 15:25:44] 📧 Preparando envío de correo... | CONTEXTO: {"destinatario":"alancorzo1512@gmail.com"}
+[2025-12-29 15:25:44] 📧 Iniciando envío de correo para PQRS | CONTEXTO: {"pqrs_id":"4","destinatario":"alancorzo1512@gmail.com","nombre":"Iverson Tarazona"}
+[2025-12-29 15:25:44] 📎 Adjuntando PDF al correo | CONTEXTO: {"ruta_pdf":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1234567890_4.pdf","tamaño":"101554 bytes"}
+[2025-12-29 15:25:44] 🚀 Enviando correo...
+[2025-12-29 15:25:48] ✅ Correo enviado exitosamente | CONTEXTO: {"pqrs_id":"4","destinatario":"alancorzo1512@gmail.com"}
+[2025-12-29 15:25:48] 🎉 PROCESO COMPLETADO EXITOSAMENTE | CONTEXTO: {"pqrs_id":"4","pdf_generado":true,"correo_enviado":true,"archivos_subidos":3,"tiempo_total":"16.024722099304 segundos"}
+[2025-12-29 15:28:36] 📥 INICIANDO ASIGNACIÓN DE RESPONSABLE PQRS | CONTEXTO: {"timestamp":"2025-12-29 15:28:36"}
+[2025-12-29 15:28:36] ✅ RESPONSABLE REASIGNADO CORRECTAMENTE | CONTEXTO: {"id_pqrs":"4","asignado_por":"13001","responsable_anterior":{"id":"13001","nombre":"Julieth Valencia"},"responsable_nuevo":{"id":3001,"nombre":"Contable"}}
+[2025-12-29 15:33:41] ═══════════════════════════════════════════════════════
+[2025-12-29 15:33:41] 🔥 ENDPOINT EJECUTADO | CONTEXTO: {"archivo":"confirmacionGerencia.php","metodo":"POST","hora":"2025-12-29 15:33:41"}
+[2025-12-29 15:33:41] 📥 INPUT RECIBIDO | CONTEXTO: {"longitud":94,"contenido":"{\"id_pqrs\":\"4\",\"estado\":1,\"observacion\":\"Prueba de respuesta al cliente\",\"id_usuario\":\"12001\"}"}
+[2025-12-29 15:33:41] ✅ JSON decodificado | CONTEXTO: {"keys":["id_pqrs","estado","observacion","id_usuario"]}
+[2025-12-29 15:33:41] 📋 DATOS EXTRAÍDOS | CONTEXTO: {"id_pqrs":"4","estado":1,"obs_length":30,"idUser":"12001"}
+[2025-12-29 15:33:41] 🔐 TRANSACCIÓN INICIADA | CONTEXTO: {"pqrs_id":"4"}
+[2025-12-29 15:33:41] 🟢 PROCESANDO CONFIRMACIÓN
+[2025-12-29 15:33:41] 💾 Actualizando PQRS...
+[2025-12-29 15:33:41] ✅ PQRS actualizada | CONTEXTO: {"rows":1}
+[2025-12-29 15:33:41] 👤 Obteniendo datos del cliente...
+[2025-12-29 15:33:41] ✅ Cliente encontrado | CONTEXTO: {"doc":"1234567890","correo":"alancorzo1512@gmail.com","nombre":"Iverson Tarazona"}
+[2025-12-29 15:33:41] 📄 Generando PDF...
+[2025-12-29 15:33:41] ✅ Plantilla leída | CONTEXTO: {"size":6640}
+[2025-12-29 15:33:41] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"29 de diciembre de 2025","fecha_registro":"29 de diciembre de 2025"}
+[2025-12-29 15:33:41] ✅ Placeholders reemplazados
+[2025-12-29 15:33:42] ✅ PDF renderizado
+[2025-12-29 15:33:43] ✅ PDF guardado | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_respuesta_pqrs\/Respuesta_PQR_4.pdf","size":100987,"existe":"SI"}
+[2025-12-29 15:33:43] 📧 Enviando correo...
+[2025-12-29 15:33:43] 🔄 Iniciando configuración de PHPMailer
+[2025-12-29 15:33:43] ✅ PHPMailer inicializado
+[2025-12-29 15:33:43] 📬 Destinatario: alancorzo1512@gmail.com
+[2025-12-29 15:33:43] 🔍 Buscando archivos adjuntos | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/soporte\/","patron":"adjunto_4_*"}
+[2025-12-29 15:33:43] 📎 Archivos encontrados | CONTEXTO: {"total":2,"archivos":["adjunto_4_1_3001.png","adjunto_4_2_3001.jpg"]}
+[2025-12-29 15:33:43] 📎 PDF adjuntado
+[2025-12-29 15:33:43] 📎 Archivo adjuntado: adjunto_4_1_3001.png
+[2025-12-29 15:33:43] 📎 Archivo adjuntado: adjunto_4_2_3001.jpg
+[2025-12-29 15:33:43] 🚀 Enviando...
+[2025-12-29 15:33:46] ✅ CORREO ENVIADO EXITOSAMENTE
+[2025-12-29 15:33:46] 🎉 TRANSACCIÓN COMPLETADA
+[2025-12-29 15:33:46] ═══════════════════════════════════════════════════════
+[2026-01-13 16:32:06] 📥 INICIANDO REGISTRO DE PQRS | CONTEXTO: {"timestamp":"2026-01-13 16:32:06"}
+[2026-01-13 16:32:06] 📋 Datos recibidos | CONTEXTO: {"campos_recibidos":["tipoSolicitud","subcategoria","nombres","apellidos","tipoDocumento","numeroDocumento","correo","telefono","departamento","ciudad","direccion","descripcion","archivos"],"tipo_solicitud":"1"}
+[2026-01-13 16:32:06] 🔄 Iniciando procesamiento de PQRS
+[2026-01-13 16:32:06] 👤 Datos del cliente recibidos | CONTEXTO: {"documento":1987654321,"tipo_documento":1,"nombres":"Ayelmer Jusephe","apellidos":"Corzo Barbosa","correo":"alancorzo1512@gmail.com"}
+[2026-01-13 16:32:06] 👤 Cliente no existe, creando nuevo registro | CONTEXTO: {"documento":1987654321}
+[2026-01-13 16:32:06] ✅ Cliente creado exitosamente | CONTEXTO: {"documento":1987654321}
+[2026-01-13 16:32:06] ℹ️ No hay archivos adjuntos para procesar
+[2026-01-13 16:32:06] 👤 Responsable asignado | CONTEXTO: {"id":2001,"nombre":"Manuel Mellado"}
+[2026-01-13 16:32:06] 📝 Datos de la PQRS | CONTEXTO: {"tipo_solicitud":1,"subtipo":3,"descripcion_longitud":"12 caracteres"}
+[2026-01-13 16:32:06] ✅ Tipo de PQRS validado | CONTEXTO: {"id":1,"nombre":"Petición"}
+[2026-01-13 16:32:06] ✅ Subtipo de PQRS validado | CONTEXTO: {"id":3,"descripcion":"Petición Consulta"}
+[2026-01-13 16:32:06] 💾 Insertando PQRS en la base de datos...
+[2026-01-13 16:32:06] ✅ PQRS registrada exitosamente | CONTEXTO: {"id_pqrs":"5","cliente":1987654321,"tipo":1,"subtipo":3}
+[2026-01-13 16:32:06] 👤 Datos del cliente recuperados para PDF | CONTEXTO: {"documento":1987654321}
+[2026-01-13 16:32:06] 📅 Fecha de registro obtenida | CONTEXTO: {"fecha":"2026-01-13 16:32:06"}
+[2026-01-13 16:32:06] 🔄 Iniciando generación de PDF...
+[2026-01-13 16:32:06] 🔄 Iniciando generación de PDF para PQRS | CONTEXTO: {"pqrs_id":"5","cliente":"Ayelmer Jusephe"}
+[2026-01-13 16:32:06] 📄 Leyendo plantilla HTML | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/assets\/docs\/PLANTILLA_CARTA_RECEPCION_PQR.html"}
+[2026-01-13 16:32:06] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"13 de enero de 2026","fecha_registro":"13 de enero de 2026"}
+[2026-01-13 16:32:06] 🔄 Generando PDF con DOMPDF | CONTEXTO: {"pqrs_id":"5"}
+[2026-01-13 16:32:11] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1987654321_5.pdf","tamaño":"101967 bytes","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1987654321_5.pdf"}
+[2026-01-13 16:32:11] 🌐 URL del PDF generada | CONTEXTO: {"url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1987654321_5.pdf"}
+[2026-01-13 16:32:11] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_1987654321_5.pdf","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1987654321_5.pdf","url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1987654321_5.pdf"}
+[2026-01-13 16:32:11] 📧 Preparando envío de correo... | CONTEXTO: {"destinatario":"alancorzo1512@gmail.com"}
+[2026-01-13 16:32:11] 📧 Iniciando envío de correo para PQRS | CONTEXTO: {"pqrs_id":"5","destinatario":"alancorzo1512@gmail.com","nombre":"Ayelmer Jusephe Corzo Barbosa"}
+[2026-01-13 16:32:11] 📎 Adjuntando PDF al correo | CONTEXTO: {"ruta_pdf":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_1987654321_5.pdf","tamaño":"101967 bytes"}
+[2026-01-13 16:32:11] 🚀 Enviando correo...
+[2026-01-13 16:32:16] ✅ Correo enviado exitosamente | CONTEXTO: {"pqrs_id":"5","destinatario":"alancorzo1512@gmail.com"}
+[2026-01-13 16:32:16] 🎉 PROCESO COMPLETADO EXITOSAMENTE | CONTEXTO: {"pqrs_id":"5","pdf_generado":true,"correo_enviado":true,"archivos_subidos":0,"tiempo_total":"10.416387081146 segundos"}
+[2026-01-13 16:37:26] 📥 INICIANDO ASIGNACIÓN DE RESPONSABLE PQRS | CONTEXTO: {"timestamp":"2026-01-13 16:37:26"}
+[2026-01-13 16:37:26] ✅ RESPONSABLE REASIGNADO CORRECTAMENTE | CONTEXTO: {"id_pqrs":"5","asignado_por":"2001","responsable_anterior":{"id":"2001","nombre":"Manuel Mellado"},"responsable_nuevo":{"id":3001,"nombre":"Contable"}}
+[2026-01-13 16:52:47] 📥 INICIANDO REGISTRO DE PQRS | CONTEXTO: {"timestamp":"2026-01-13 16:52:47"}
+[2026-01-13 16:52:47] 📋 Datos recibidos | CONTEXTO: {"campos_recibidos":["tipoSolicitud","subcategoria","nombres","apellidos","tipoDocumento","numeroDocumento","correo","telefono","departamento","ciudad","direccion","descripcion","archivos"],"tipo_solicitud":"1"}
+[2026-01-13 16:52:47] 🔄 Iniciando procesamiento de PQRS
+[2026-01-13 16:52:47] 👤 Datos del cliente recibidos | CONTEXTO: {"documento":987456123654,"tipo_documento":1,"nombres":"Elkin","apellidos":"Rodríguez","correo":"alancorzo1512@gmail.com"}
+[2026-01-13 16:52:47] 👤 Cliente no existe, creando nuevo registro | CONTEXTO: {"documento":987456123654}
+[2026-01-13 16:52:47] ✅ Cliente creado exitosamente | CONTEXTO: {"documento":987456123654}
+[2026-01-13 16:52:47] ℹ️ No hay archivos adjuntos para procesar
+[2026-01-13 16:52:47] 👤 Responsable asignado | CONTEXTO: {"id":2001,"nombre":"Manuel Mellado"}
+[2026-01-13 16:52:47] 📝 Datos de la PQRS | CONTEXTO: {"tipo_solicitud":1,"subtipo":3,"descripcion_longitud":"12 caracteres"}
+[2026-01-13 16:52:47] ✅ Tipo de PQRS validado | CONTEXTO: {"id":1,"nombre":"Petición"}
+[2026-01-13 16:52:47] ✅ Subtipo de PQRS validado | CONTEXTO: {"id":3,"descripcion":"Petición Consulta"}
+[2026-01-13 16:52:47] 💾 Insertando PQRS en la base de datos...
+[2026-01-13 16:52:47] ✅ PQRS registrada exitosamente | CONTEXTO: {"id_pqrs":"6","cliente":987456123654,"tipo":1,"subtipo":3}
+[2026-01-13 16:52:47] ⚠️ ADVERTENCIA: Cliente no encontrado después de registro/actualización | CONTEXTO: {"documento":987456123654}
+[2026-01-13 16:52:47] 📅 Fecha de registro obtenida | CONTEXTO: {"fecha":"2026-01-13 16:52:47"}
+[2026-01-13 16:52:47] 🔄 Iniciando generación de PDF...
+[2026-01-13 16:52:47] 🔄 Iniciando generación de PDF para PQRS | CONTEXTO: {"pqrs_id":"6","cliente":"Elkin"}
+[2026-01-13 16:52:47] 📄 Leyendo plantilla HTML | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/assets\/docs\/PLANTILLA_CARTA_RECEPCION_PQR.html"}
+[2026-01-13 16:52:47] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"13 de enero de 2026","fecha_registro":"13 de enero de 2026"}
+[2026-01-13 16:52:47] 🔄 Generando PDF con DOMPDF | CONTEXTO: {"pqrs_id":"6"}
+[2026-01-13 16:52:48] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_987456123654_6.pdf","tamaño":"101997 bytes","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_987456123654_6.pdf"}
+[2026-01-13 16:52:48] 🌐 URL del PDF generada | CONTEXTO: {"url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_987456123654_6.pdf"}
+[2026-01-13 16:52:48] ✅ PDF generado exitosamente | CONTEXTO: {"archivo":"Carta_Recepcion_PQRS_987456123654_6.pdf","ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_987456123654_6.pdf","url":"http:\/\/192.168.0.106\/backend_pqrs\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_987456123654_6.pdf"}
+[2026-01-13 16:52:48] 📧 Preparando envío de correo... | CONTEXTO: {"destinatario":"alancorzo1512@gmail.com"}
+[2026-01-13 16:52:48] 📧 Iniciando envío de correo para PQRS | CONTEXTO: {"pqrs_id":"6","destinatario":"alancorzo1512@gmail.com","nombre":"Elkin Rodríguez"}
+[2026-01-13 16:52:48] 📎 Adjuntando PDF al correo | CONTEXTO: {"ruta_pdf":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_pqrs\/Carta_Recepcion_PQRS_987456123654_6.pdf","tamaño":"101997 bytes"}
+[2026-01-13 16:52:48] 🚀 Enviando correo...
+[2026-01-13 16:52:51] ✅ Correo enviado exitosamente | CONTEXTO: {"pqrs_id":"6","destinatario":"alancorzo1512@gmail.com"}
+[2026-01-13 16:52:51] 🎉 PROCESO COMPLETADO EXITOSAMENTE | CONTEXTO: {"pqrs_id":"6","pdf_generado":true,"correo_enviado":true,"archivos_subidos":0,"tiempo_total":"3.249657869339 segundos"}
+[2026-01-13 16:53:07] 📥 INICIANDO ASIGNACIÓN DE RESPONSABLE PQRS | CONTEXTO: {"timestamp":"2026-01-13 16:53:07"}
+[2026-01-13 16:53:07] ✅ RESPONSABLE REASIGNADO CORRECTAMENTE | CONTEXTO: {"id_pqrs":"6","asignado_por":"2001","responsable_anterior":{"id":"2001","nombre":"Manuel Mellado"},"responsable_nuevo":{"id":12001,"nombre":"Theo Gelvez"}}
+[2026-01-13 16:54:26] ═══════════════════════════════════════════════════════
+[2026-01-13 16:54:26] 🔥 ENDPOINT EJECUTADO | CONTEXTO: {"archivo":"confirmacionGerencia.php","metodo":"POST","hora":"2026-01-13 16:54:26"}
+[2026-01-13 16:54:26] 📥 INPUT RECIBIDO | CONTEXTO: {"longitud":91,"contenido":"{\"id_pqrs\":\"6\",\"estado\":1,\"observacion\":\"Prueba de parte de Gerencia\",\"id_usuario\":\"12001\"}"}
+[2026-01-13 16:54:26] ✅ JSON decodificado | CONTEXTO: {"keys":["id_pqrs","estado","observacion","id_usuario"]}
+[2026-01-13 16:54:26] 📋 DATOS EXTRAÍDOS | CONTEXTO: {"id_pqrs":"6","estado":1,"obs_length":27,"idUser":"12001"}
+[2026-01-13 16:54:26] 🔐 TRANSACCIÓN INICIADA | CONTEXTO: {"pqrs_id":"6"}
+[2026-01-13 16:54:26] 🟢 PROCESANDO CONFIRMACIÓN
+[2026-01-13 16:54:26] 💾 Actualizando PQRS...
+[2026-01-13 16:54:26] ✅ PQRS actualizada | CONTEXTO: {"rows":1}
+[2026-01-13 16:54:26] 👤 Obteniendo datos del cliente...
+[2026-01-13 16:54:26] ✅ Cliente encontrado | CONTEXTO: {"doc":"2147483647","correo":"alancorzo1512@gmail.com","nombre":"Elkin Rodríguez"}
+[2026-01-13 16:54:26] 📄 Generando PDF...
+[2026-01-13 16:54:26] ✅ Plantilla leída | CONTEXTO: {"size":6640}
+[2026-01-13 16:54:26] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"13 de enero de 2026","fecha_registro":"13 de enero de 2026"}
+[2026-01-13 16:54:26] ✅ Placeholders reemplazados
+[2026-01-13 16:54:27] ✅ PDF renderizado
+[2026-01-13 16:54:27] ✅ PDF guardado | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_respuesta_pqrs\/Respuesta_PQR_6.pdf","size":101335,"existe":"SI"}
+[2026-01-13 16:54:27] 📧 Enviando correo...
+[2026-01-13 16:54:27] 🔄 Iniciando configuración de PHPMailer
+[2026-01-13 16:54:27] ✅ PHPMailer inicializado
+[2026-01-13 16:54:27] 📬 Destinatario: alancorzo1512@gmail.com
+[2026-01-13 16:54:27] 🔍 Buscando archivos adjuntos | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/soporte\/","patron":"adjunto_6_*"}
+[2026-01-13 16:54:27] 📎 Archivos encontrados | CONTEXTO: {"total":1,"archivos":["adjunto_6_1_12001.png"]}
+[2026-01-13 16:54:27] 📎 PDF adjuntado
+[2026-01-13 16:54:27] 📎 Archivo adjuntado: adjunto_6_1_12001.png
+[2026-01-13 16:54:27] 🚀 Enviando...
+[2026-01-13 16:54:29] ✅ CORREO ENVIADO EXITOSAMENTE
+[2026-01-13 16:54:29] 🎉 TRANSACCIÓN COMPLETADA
+[2026-01-13 16:54:29] ═══════════════════════════════════════════════════════
+[2026-01-13 16:54:33] ═══════════════════════════════════════════════════════
+[2026-01-13 16:54:33] 🔥 ENDPOINT EJECUTADO | CONTEXTO: {"archivo":"confirmacionGerencia.php","metodo":"POST","hora":"2026-01-13 16:54:33"}
+[2026-01-13 16:54:33] 📥 INPUT RECIBIDO | CONTEXTO: {"longitud":89,"contenido":"{\"id_pqrs\":\"5\",\"estado\":1,\"observacion\":\"aaaaaaaaaaaaaaaaaaaaaaaaa\",\"id_usuario\":\"12001\"}"}
+[2026-01-13 16:54:33] ✅ JSON decodificado | CONTEXTO: {"keys":["id_pqrs","estado","observacion","id_usuario"]}
+[2026-01-13 16:54:33] 📋 DATOS EXTRAÍDOS | CONTEXTO: {"id_pqrs":"5","estado":1,"obs_length":25,"idUser":"12001"}
+[2026-01-13 16:54:33] 🔐 TRANSACCIÓN INICIADA | CONTEXTO: {"pqrs_id":"5"}
+[2026-01-13 16:54:33] 🟢 PROCESANDO CONFIRMACIÓN
+[2026-01-13 16:54:33] 💾 Actualizando PQRS...
+[2026-01-13 16:54:33] ✅ PQRS actualizada | CONTEXTO: {"rows":1}
+[2026-01-13 16:54:33] 👤 Obteniendo datos del cliente...
+[2026-01-13 16:54:33] ✅ Cliente encontrado | CONTEXTO: {"doc":"1987654321","correo":"alancorzo1512@gmail.com","nombre":"Ayelmer Jusephe Corzo Barbosa"}
+[2026-01-13 16:54:33] 📄 Generando PDF...
+[2026-01-13 16:54:33] ✅ Plantilla leída | CONTEXTO: {"size":6640}
+[2026-01-13 16:54:33] 📅 Procesando fechas para PDF | CONTEXTO: {"fecha_actual":"13 de enero de 2026","fecha_registro":"13 de enero de 2026"}
+[2026-01-13 16:54:33] ✅ Placeholders reemplazados
+[2026-01-13 16:54:34] ✅ PDF renderizado
+[2026-01-13 16:54:34] ✅ PDF guardado | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/cartas_respuesta_pqrs\/Respuesta_PQR_5.pdf","size":101475,"existe":"SI"}
+[2026-01-13 16:54:34] 📧 Enviando correo...
+[2026-01-13 16:54:34] 🔄 Iniciando configuración de PHPMailer
+[2026-01-13 16:54:34] ✅ PHPMailer inicializado
+[2026-01-13 16:54:34] 📬 Destinatario: alancorzo1512@gmail.com
+[2026-01-13 16:54:34] 🔍 Buscando archivos adjuntos | CONTEXTO: {"ruta":"C:\\xampp\\htdocs\\backend_pqrs\\api\\pqrs\\registrar\/..\/..\/..\/uploads\/soporte\/","patron":"adjunto_5_*"}
+[2026-01-13 16:54:34] 📎 Archivos encontrados | CONTEXTO: {"total":3,"archivos":["adjunto_5_1_13001.pdf","adjunto_5_2_13001.png","adjunto_5_3_13001.xlsx"]}
+[2026-01-13 16:54:34] 📎 PDF adjuntado
+[2026-01-13 16:54:34] 📎 Archivo adjuntado: adjunto_5_1_13001.pdf
+[2026-01-13 16:54:34] 📎 Archivo adjuntado: adjunto_5_2_13001.png
+[2026-01-13 16:54:34] 📎 Archivo adjuntado: adjunto_5_3_13001.xlsx
+[2026-01-13 16:54:34] 🚀 Enviando...
+[2026-01-13 16:54:39] ✅ CORREO ENVIADO EXITOSAMENTE
+[2026-01-13 16:54:39] 🎉 TRANSACCIÓN COMPLETADA
+[2026-01-13 16:54:39] ═══════════════════════════════════════════════════════
+[2026-04-17 10:08:11] 📥 INICIANDO ASIGNACIÓN DE RESPONSABLE PQRS | CONTEXTO: {"timestamp":"2026-04-17 10:08:11"}
+[2026-04-17 10:08:11] ✅ RESPONSABLE REASIGNADO CORRECTAMENTE | CONTEXTO: {"id_pqrs":7,"asignado_por":2001,"responsable_anterior":{"id":2001,"nombre":"Manuel Rebolledo"},"responsable_nuevo":{"id":11001,"nombre":"Gabbie Antolinez"}}

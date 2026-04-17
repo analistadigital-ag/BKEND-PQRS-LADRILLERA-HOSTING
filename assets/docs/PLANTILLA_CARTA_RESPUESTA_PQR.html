@@ -1,0 +1,243 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet"> -->
+    <style type="text/css">
+        /* @import url(https://themes.googleusercontent.com/fonts/css?kit=fpjTOVmNbO4Lz34iLyptLTi9jKYd1gJzj5O2gWsEpXol-nTHck7FFkZplK5meosG); */
+        @import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+        
+        @page {
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        
+        body {
+            font-family: "Arimo", sans-serif !important;
+            font-size: 12pt;
+        }
+
+        .lst-kix_list_1-3>li:before {
+            content: "\0025aa   ";
+        }
+
+        .lst-kix_list_1-4>li:before {
+            content: "\0025aa   ";
+        }
+
+        ul.lst-kix_list_1-0 {
+            list-style-type: none;
+        }
+
+        .lst-kix_list_1-7>li:before {
+            content: "\0025aa   ";
+        }
+
+        .lst-kix_list_1-5>li:before {
+            content: "\0025aa   ";
+        }
+
+        .lst-kix_list_1-6>li:before {
+            content: "\0025aa   ";
+        }
+
+        ul.lst-kix_list_1-3 {
+            list-style-type: none;
+        }
+
+        .lst-kix_list_1-0>li:before {
+            content: "\0025cf   ";
+        }
+
+        ul.lst-kix_list_1-4 {
+            list-style-type: none;
+        }
+
+        .lst-kix_list_1-8>li:before {
+            content: "\0025aa   ";
+        }
+
+        ul.lst-kix_list_1-1 {
+            list-style-type: none;
+        }
+
+        ul.lst-kix_list_1-2 {
+            list-style-type: none;
+        }
+
+        ul.lst-kix_list_1-7 {
+            list-style-type: none;
+        }
+
+        .lst-kix_list_1-1>li:before {
+            content: "o  ";
+        }
+
+        .lst-kix_list_1-2>li:before {
+            content: "\0025aa   ";
+        }
+
+        ul.lst-kix_list_1-8 {
+            list-style-type: none;
+        }
+
+        ul.lst-kix_list_1-5 {
+            list-style-type: none;
+        }
+
+        ul.lst-kix_list_1-6 {
+            list-style-type: none;
+        }
+
+        ol {
+            margin: 0;
+            padding: 0;
+        }
+
+        table td,
+        table th {
+            padding: 0;
+            margin: 0;
+        }
+
+        .c0 {
+            color: #000000;
+            font-weight: 400;
+            text-decoration: none;
+            vertical-align: baseline;
+            font-style: normal;
+        }
+
+        .c1 {
+            padding-top: 0pt;
+            padding-bottom: 0pt;
+            line-height: 1;
+            orphans: 2;
+            widows: 2;
+            text-align: justify;
+        }
+
+        .c7 {
+            padding-top: 0pt;
+            padding-bottom: 0pt;
+            line-height: 1;
+            text-align: left;
+        }
+
+        .c10 {
+            background-color: #ffffff;
+            margin: 0 auto;
+            width: 480pt;
+        }
+
+        .marca-de-agua {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            opacity: 0.7;
+            z-index: -1;
+            width: 100%;
+            height: auto;
+        }
+
+        .pie-de-pagina {
+            bottom: 0;
+            left: 0;
+        }
+
+        /* .pie-de-pagina img {
+        width: 100%;
+        height: auto;
+        opacity: 0.5;
+      } */
+    </style>
+</head>
+
+<body class="c10 doc-content">
+    <div>
+        <img src="https://www.arrozgelvez.com//backend_pqrs/assets/images/fondo.jpeg" alt="" class="marca-de-agua">
+    </div>
+    <!-- <table width="100%" style="margin-bottom:20px;">
+    <tr>
+        <td style="width:50%;opacity:0.5;">
+            <img src="http://192.168.0.202/backend_averias/assets/images/logoNit.png"
+                 width="150">
+        </td>
+
+        <td style="width:50%; text-align:right;">
+            <p style="margin:0;">San José de Cúcuta</p>
+        </td>
+    </tr>
+</table> -->
+    <!-- <p class="c1">
+        <span class="c0"><br /><br />Cúcuta, </span>
+        <span class="c0" >{{fecha}}</span>
+    </p> -->
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    
+    <p class="c1" style="text-align: right;">
+        <span class="c0">San José de Cúcuta, {{mes}} {{dia}} de año {{año}}</span>
+    </p>
+
+    <p class="c1">
+        <span class="c0"><br /><br />Señor(a), </span>
+        
+    </p>
+    <p style="font-weight: bold;">
+        {{nombre_completo}}<br />
+        {{correo}}<br />
+        {{ciudad_cliente}} <br />
+    </p>
+    <p>
+    <!-- Radicado es el mismo id de la PQR -->
+        <span style="font-weight: bold;" class="c0 c4">Asunto: </span>Respuesta PQR No. {{radicado}} 
+    </p>
+
+    <p class="c1"><span class="c0">Estimado(a) cliente cordial saludo,</span></p>
+
+    <p class="c1">
+        <span class="c0">
+            En atención a su PQRS radicada el {{fecha_radicacion}}, le informamos que, tras la revisión realizada por el equipo de 
+            <span style="font-weight: bold">Arroz Gelvez</span>, 
+            se dio respuesta a su solicitud con el siguiente resultado:
+        </span>
+    </p>
+
+    <p class="c1">
+        <span style="font-weight: bold">Resultado:</span>
+        <span class="c0">
+            {{respuesta_cliente}}
+        </span>
+    </p>
+
+    <p class="c1">
+        <span class="c0">
+            De ser aplicable, se implementaron acciones correctivas para evitar situaciones similares.
+        </span>
+    </p>
+
+    <p class="c1">
+        <span class="c0">
+            Agradecemos su comunicación, la cual contribuye a nuestro proceso de mejora continua, la confianza al escribirnos y la
+            oportunidad de seguir cuidando la calidad de nuestros productos, procesos y servicios para usted y su familia.
+        </span>
+    </p>
+    <p class="c1"><span class="c0">Atentamente,</span></p>
+
+    <p>
+        <span style="font-weight: bold;" class="c0">Arrocera Gelvez S.A.S.<br /></span>
+        <a href="" style="color: rgb(0, 89, 255); text-decoration: none;">servicioalcliente@arrozgelvez.com<br /></a>
+        <span class="c0">PBX 3103159298</span>
+    </p>
+    <!-- <div class="pie-de-pagina">
+      <img src="http://192.168.0.202/backend_averias/assets/images/PIE_DE_PAGINA.png" alt="">
+    </div>  -->
+</body>
+
+</html>
